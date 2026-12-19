@@ -1,0 +1,8 @@
+Başlangıç: yönetici 4 istemciyi kaydetti; 4/4 çevrimiçi. Saldırganın elinde: ağ erişimi, ca.crt (açık), kendi anahtar çifti.
+
+S1  saldırgan kendi açık anahtarını kaydeder   -> BAŞARILI (node_id=8016855613137610711), hiçbir yönetici kimlik bilgisi istenmedi
+S2  saldırgan federasyona 5. düğüm olarak katılır -> KABUL
+S3  saldırgan kayıtlı düğümleri listeler        -> 5 düğüm (node_id, durum, zaman) ifşa oldu
+S4  saldırgan çalışan istemci 3'ü (node_id=14812465141890768928) siler -> BAŞARILI
+    istemci 3'ün sonraki istekleri reddedildi:       1 /v1/fleet/deactivate-node HTTP/1.1" 401;      1 /v1/fleet/send-node-heartbeat HTTP/1.1" 401;
+    istemci 3 süreci: KAPANDI (hizmet dışı)

@@ -1,0 +1,16 @@
+>> SuperNode 4 -> 127.0.0.1:9092 (tls, zehir=%0)
+[92mINFO [0m:      Starting Flower SuperNode
+INFO:     Started server process [250987]
+INFO:     Waiting for application startup.
+[92mINFO [0m:      FastAPI lifespan: startup
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:9104 (Press CTRL+C to quit)
+[92mINFO [0m:      SuperNode ID: 14268786660655437203
+[92mINFO [0m:      Starting Flower SuperExec
+[92mINFO [0m:      SuperNode terminated gracefully.
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+[92mINFO [0m:      FastAPI lifespan: shutdown
+INFO:     Application shutdown complete.
+INFO:     Finished server process [250987]
+[92mINFO [0m:      SuperExec terminated gracefully.

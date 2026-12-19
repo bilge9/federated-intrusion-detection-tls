@@ -1,0 +1,31 @@
+{
+  "deney": "E6_z30",
+  "tohum": 43,
+  "senaryo": "iid",
+  "strateji": "fedmedian",
+  "tur_sayisi": 10,
+  "toplam_sure_sn": 117.368,
+  "birlestirme_sure_ort_ms": 2.246,
+  "test_kaybi": 0.04071752354502678,
+  "accuracy": 0.9904,
+  "precision": 0.9987794955248169,
+  "attack_recall": 0.982,
+  "f1": 0.9903186768858411,
+  "fpr": 0.0012,
+  "tp": 2455,
+  "tn": 2497,
+  "fp": 3,
+  "fn": 45,
+  "run_config": {
+    "deney": "E6_z30",
+    "senaryo": "iid",
+    "strateji": "fedmedian",
+    "tohum": 43,
+    "num-server-rounds": 10,
+    "local-epochs": 1,
+    "lr": 0.001,
+    "batch-size": 128,
+    "veri-koku": "/home/bilge/Desktop/BGT/FL_TLS_Ortak_Veri_v1",
+    "sonuc-klasoru": "/home/bilge/Desktop/BGT/fl_ids/sonuclar"
+  }
+}

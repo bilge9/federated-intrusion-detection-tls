@@ -1,0 +1,36 @@
+Kayıtlı istemciler (yönetici, flwr supernode register):
+   istemci   node_id               parmak_izi
+   istemci1  2786989892318524276   SHA256:w7zO071tXXUYHGmnRazuHbR7EqGL2lzCoSQHQSSmmMY
+   istemci2  2139305429890983529   SHA256:AWhdFZcSCv+vyv/lkj/xzqR4kKyyeu8EoIIseKNnG2g
+   istemci3  3428915001226621247   SHA256:N9pccP/W2GwiEh3UVP7GGgnB6f8TMHJ3YZTfAOnVGFI
+   istemci4  14268786660655437203  SHA256:ffIZ+Jk0Tx8vl/OZN2ksWwRTlCEMm/W480CVC8OKjIc
+
+P1   istemci1 (node_id=2786989892318524276)                 -> KABUL  [GEÇTİ]
+P2   istemci2 (node_id=2139305429890983529)                 -> KABUL  [GEÇTİ]
+P3   istemci3 (node_id=3428915001226621247)                 -> KABUL  [GEÇTİ]
+P4   istemci4 (node_id=14268786660655437203)                 -> KABUL  [GEÇTİ]
+N1   kayıtsız 5. istemci                     -> RED    [GEÇTİ]  [code: 2004] Failed to activate SuperNode Exit Code: 305 
+N2a  istemci 2 adına yanlış özel anahtar      -> RED    [GEÇTİ]  [code: 2004] Failed to activate SuperNode Exit Code: 305 
+N2b  K   gerçek özel anahtarla imza (kontrol)     beklenen=200 alınan=200 [GEÇTİ] 
+N2b  S1  saldırganın özel anahtarıyla imza        beklenen=401 alınan=401 [GEÇTİ] {"detail":"Invalid SuperNode authentication"}
+N2b  S2  imza başlıkları yok                      beklenen=401 alınan=401 [GEÇTİ] {"detail":"Invalid SuperNode authentication"}
+N2b  S3  10 dk önceki zaman damgası (replay)      beklenen=401 alınan=401 [GEÇTİ] {"detail":"Invalid SuperNode authentication"}
+N3a  istemci4 (node_id=14268786660655437203) kayıttan silindi; çalışan istemci 4'ün sonraki istekleri reddedildi:  1 /v1/fleet/deactivate-node HTTP/1.1" 401; 1 /v1/fleet/pull-messages HTTP/1.1" 401;
+N3b  yetkisi kaldırılmış istemci4 yeniden bağlanıyor -> RED    [GEÇTİ]  [code: 2004] Failed to activate SuperNode Exit Code: 305 
+
+Sunucu günlüğünden kanıt satırları:
+   [92mINFO [0m:      [Fleet.ActivateNode] Activated node_id=14268786660655437203
+   [92mINFO [0m:      [Fleet.ActivateNode] Activated node_id=2786989892318524276
+   [92mINFO [0m:      [Fleet.ActivateNode] Activated node_id=3428915001226621247
+   [92mINFO [0m:      [Fleet.ActivateNode] Activated node_id=2139305429890983529
+   [91mERROR [0m:     [/v1/fleet/activate-node][ApiError:2004] Attempted to register SuperNode with public key: <açık anahtar>, exception: No SuperNode found with the given public key.
+   2026-12-10T14:59:56.531Z INFO [uvicorn.access] 127.0.0.1:43840 - "POST /v1/fleet/activate-node HTTP/1.1" 412
+   [91mERROR [0m:     [/v1/fleet/activate-node][ApiError:2004] Attempted to register SuperNode with public key: <açık anahtar>, exception: No SuperNode found with the given public key.
+   2026-12-10T14:59:58.000Z INFO [uvicorn.access] 127.0.0.1:52008 - "POST /v1/fleet/activate-node HTTP/1.1" 412
+   2026-12-10T14:59:58.539Z INFO [uvicorn.access] 127.0.0.1:52016 - "POST /v1/fleet/send-node-heartbeat HTTP/1.1" 401
+   2026-12-10T14:59:58.543Z INFO [uvicorn.access] 127.0.0.1:52028 - "POST /v1/fleet/send-node-heartbeat HTTP/1.1" 401
+   2026-12-10T14:59:58.547Z INFO [uvicorn.access] 127.0.0.1:52042 - "POST /v1/fleet/send-node-heartbeat HTTP/1.1" 401
+   2026-12-10T15:00:01.879Z INFO [uvicorn.access] 127.0.0.1:59486 - "POST /v1/fleet/pull-messages HTTP/1.1" 401
+   2026-12-10T15:00:02.023Z INFO [uvicorn.access] 127.0.0.1:59486 - "POST /v1/fleet/deactivate-node HTTP/1.1" 401
+   [91mERROR [0m:     [/v1/fleet/activate-node][ApiError:2004] Attempted to register SuperNode with public key: <açık anahtar>, exception: No SuperNode found with the given public key.
+   2026-12-10T15:00:16.985Z INFO [uvicorn.access] 127.0.0.1:35066 - "POST /v1/fleet/activate-node HTTP/1.1" 412

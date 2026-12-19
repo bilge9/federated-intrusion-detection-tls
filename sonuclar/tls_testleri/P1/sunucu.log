@@ -1,0 +1,28 @@
+>> SuperLink: 127.0.0.1:9092 (tls, sertifika: sunucu.crt)
+[93mWARNING [0m:   SuperNode authentication is disabled. The SuperLink will accept connections from any SuperNode.
+[92mINFO [0m:      Starting Flower SuperLink
+[92mINFO [0m:      Starting the SuperLink Runtime HTTP API on 127.0.0.1:9092.
+[92mINFO [0m:      Starting the SuperLink Control HTTP API on 127.0.0.1:9092.
+[92mINFO [0m:      Starting the SuperLink Fleet HTTP API on 127.0.0.1:9092.
+2026-12-10T14:50:11.091Z INFO [uvicorn.error] Started server process [247822]
+2026-12-10T14:50:11.091Z INFO [uvicorn.error] Waiting for application startup.
+[92mINFO [0m:      FastAPI lifespan: startup
+[92mINFO [0m:      SuperLinkLifespan: start
+2026-12-10T14:50:11.092Z INFO [uvicorn.error] Application startup complete.
+2026-12-10T14:50:11.092Z INFO [uvicorn.error] Uvicorn running on https://127.0.0.1:9092 (Press CTRL+C to quit)
+[92mINFO [0m:      Starting Flower SuperExec
+2026-12-10T14:50:12.066Z INFO [uvicorn.access] 127.0.0.1:59952 - "POST /v1/fleet/register-node HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.ActivateNode] Activated node_id=17168049773590379719
+2026-12-10T14:50:12.070Z INFO [uvicorn.access] 127.0.0.1:59952 - "POST /v1/fleet/activate-node HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.DeactivateNode] Deactivated node_id=17168049773590379719
+2026-12-10T14:50:36.357Z INFO [uvicorn.access] 127.0.0.1:59952 - "POST /v1/fleet/deactivate-node HTTP/1.1" 200
+2026-12-10T14:50:36.363Z INFO [uvicorn.access] 127.0.0.1:59952 - "POST /v1/fleet/unregister-node HTTP/1.1" 200
+2026-12-10T14:50:37.581Z INFO [uvicorn.error] Shutting down
+2026-12-10T14:50:37.682Z INFO [uvicorn.error] Waiting for connections to close. (CTRL+C to force quit)
+[93mWARNING [0m:   Connection attempt failed, retrying in 0.05 seconds
+2026-12-10T14:50:38.083Z INFO [uvicorn.error] Waiting for application shutdown.
+[92mINFO [0m:      SuperLinkLifespan: stop
+[92mINFO [0m:      SuperExec terminated gracefully.
+[92mINFO [0m:      FastAPI lifespan: shutdown
+2026-12-10T14:50:38.299Z INFO [uvicorn.error] Application shutdown complete.
+2026-12-10T14:50:38.299Z INFO [uvicorn.error] Finished server process [247822]

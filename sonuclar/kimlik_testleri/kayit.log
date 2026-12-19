@@ -1,0 +1,15 @@
+>> istemci1 kaydediliyor (SHA256:w7zO071tXXUYHGmnRazuHbR7EqGL2lzCoSQHQSSmmMY)
+Using SuperLink: tls (127.0.0.1:9092)
+✅ SuperNode 2786989892318524276 registered successfully.
+>> istemci2 kaydediliyor (SHA256:AWhdFZcSCv+vyv/lkj/xzqR4kKyyeu8EoIIseKNnG2g)
+Using SuperLink: tls (127.0.0.1:9092)
+✅ SuperNode 2139305429890983529 registered successfully.
+>> istemci3 kaydediliyor (SHA256:N9pccP/W2GwiEh3UVP7GGgnB6f8TMHJ3YZTfAOnVGFI)
+Using SuperLink: tls (127.0.0.1:9092)
+✅ SuperNode 3428915001226621247 registered successfully.
+>> istemci4 kaydediliyor (SHA256:ffIZ+Jk0Tx8vl/OZN2ksWwRTlCEMm/W480CVC8OKjIc)
+Using SuperLink: tls (127.0.0.1:9092)
+✅ SuperNode 14268786660655437203 registered successfully.
+>> istemci4 (node_id=14268786660655437203) yetkisi kaldırılıyor
+Using SuperLink: tls (127.0.0.1:9092)
+✅ SuperNode 14268786660655437203 unregistered successfully.

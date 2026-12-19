@@ -1,0 +1,29 @@
+{
+  "imza": "başlangıç modeli ag.0.weight[:16] (float32 LE, 64 bayt)",
+  "imza_hex": "82b9fa3df018083ee1a719bd35a0163eecb40fbdfa59043d12a99fbd4c98c03d348c103e7b96f0bdee850e3e8a82f53c6b49f23d5ba7b13c44219e3dc935b9bc",
+  "e2_sifresiz.pcapng": {
+    "tcp_akis_sayisi": 117,
+    "uygulama_baytlari": {
+      "istemci->sunucu": 3618417,
+      "sunucu->istemci": 2667947
+    },
+    "agirlik_imzasi_bulunan_akis": 5,
+    "agirlik_imzasi_bulunan_yon": [
+      "istemci->sunucu",
+      "sunucu->istemci"
+    ],
+    "duz_metin_'/v1/fleet/push-object'": 640,
+    "duz_metin_'application/protobuf'": 8914
+  },
+  "e3_tls.pcapng": {
+    "tcp_akis_sayisi": 107,
+    "uygulama_baytlari": {
+      "istemci->sunucu": 3778837,
+      "sunucu->istemci": 2895970
+    },
+    "agirlik_imzasi_bulunan_akis": 0,
+    "agirlik_imzasi_bulunan_yon": [],
+    "duz_metin_'/v1/fleet/push-object'": 0,
+    "duz_metin_'application/protobuf'": 0
+  }
+}

@@ -1,0 +1,45 @@
+>> SuperNode 3 -> 127.0.0.1:9092 (tls, zehir=%0)
+[92mINFO [0m:      Starting Flower SuperNode
+INFO:     Started server process [286413]
+INFO:     Waiting for application startup.
+[92mINFO [0m:      FastAPI lifespan: startup
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:9103 (Press CTRL+C to quit)
+[92mINFO [0m:      SuperNode ID: 14812465141890768928
+[92mINFO [0m:      Starting Flower SuperExec
+Exception in thread Thread-2 (_run):
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/threading.py", line 1073, in _bootstrap_inner
+[92mINFO [0m:      SuperNode terminated gracefully.
+    self.run()
+  File "/usr/lib/python3.12/threading.py", line 1010, in run
+    self._target(*self._args, **self._kwargs)
+  File "/home/bilge/Desktop/BGT/fl_ids/.venv/lib/python3.12/site-packages/flwr/supercore/heartbeat.py", line 98, in _run
+    self._retry_invoker.invoke(self._heartbeat)
+  File "/home/bilge/Desktop/BGT/fl_ids/.venv/lib/python3.12/site-packages/flwr/supercore/retry/retry_invoker.py", line 266, in invoke
+    ret = target(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/bilge/Desktop/BGT/fl_ids/.venv/lib/python3.12/site-packages/flwr/supercore/heartbeat.py", line 116, in _heartbeat
+    if not self.heartbeat_fn():
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/bilge/Desktop/BGT/fl_ids/.venv/lib/python3.12/site-packages/flwr/supernode/fleet_http_connection.py", line 121, in send_node_heartbeat
+    response = client.SendNodeHeartbeat(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/bilge/Desktop/BGT/fl_ids/.venv/lib/python3.12/site-packages/flwr/supernode/fleet_http_client.py", line 97, in SendNodeHeartbeat
+    return self._unary_unary(
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/bilge/Desktop/BGT/fl_ids/.venv/lib/python3.12/site-packages/flwr/supercore/protobuf/client.py", line 194, in _unary_unary
+    else send()
+         ^^^^^^
+  File "/home/bilge/Desktop/BGT/fl_ids/.venv/lib/python3.12/site-packages/flwr/supercore/protobuf/client.py", line 188, in send
+INFO:     Shutting down
+    http_response.raise_for_status()
+  File "/home/bilge/Desktop/BGT/fl_ids/.venv/lib/python3.12/site-packages/httpx/_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '401 Unauthorized' for url 'https://127.0.0.1:9092/v1/fleet/send-node-heartbeat'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401
+INFO:     Waiting for application shutdown.
+[92mINFO [0m:      FastAPI lifespan: shutdown
+INFO:     Application shutdown complete.
+INFO:     Finished server process [286413]
+[92mINFO [0m:      SuperExec terminated gracefully.

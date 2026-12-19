@@ -1,0 +1,42 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "fedids"
+version = "1.0.0"
+description = "Federe öğrenme tabanlı saldırı tespiti (TLS + istemci kimlik doğrulaması)"
+requires-python = ">=3.11"
+# Tam sürüm kilidi: requirements.lock.txt
+dependencies = [
+    "flwr==1.44.0",
+    "torch==2.15.0",
+    "numpy==2.5.5",
+    "pandas==3.1.2",
+    "matplotlib==3.11.2",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["fedids"]
+
+[tool.flwr.app]
+publisher = "bgt"
+# Uygulama paketine (FAB) yalnızca kaynak kod girer; veri, sonuç ve anahtarlar girmez.
+fab-include = ["fedids/**/*.py"]
+
+[tool.flwr.app.components]
+serverapp = "fedids.server_app:app"
+clientapp = "fedids.client_app:app"
+
+[tool.flwr.app.config]
+deney = "E2"
+senaryo = "iid"            # iid | noniid
+strateji = "fedavg"        # fedavg | fedmedian (E6 savunması)
+tohum = 42
+num-server-rounds = 10
+local-epochs = 1
+lr = 0.001
+batch-size = 128
+# Sunucu tarafı yollar (mutlak); başlatma betiği --run-config ile verir.
+veri-koku = ""
+sonuc-klasoru = ""

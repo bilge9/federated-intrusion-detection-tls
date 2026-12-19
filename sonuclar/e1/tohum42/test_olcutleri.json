@@ -1,0 +1,23 @@
+{
+  "deney": "E1",
+  "tohum": 42,
+  "egitim_suresi_sn": 12.293,
+  "test_kaybi": 0.03803657740354538,
+  "accuracy": 0.9906,
+  "precision": 0.9991859991859992,
+  "attack_recall": 0.982,
+  "f1": 0.9905184587452087,
+  "fpr": 0.0008,
+  "tp": 2455,
+  "tn": 2498,
+  "fp": 2,
+  "fn": 45,
+  "ayarlar": {
+    "experiment": "E1",
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "batch_size": 128,
+    "epochs": 10,
+    "seed": 42
+  }
+}

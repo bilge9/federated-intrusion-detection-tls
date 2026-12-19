@@ -1,0 +1,4 @@
+K   gerçek özel anahtarla imza (kontrol)     beklenen=200 alınan=200 [GEÇTİ] 
+S1  saldırganın özel anahtarıyla imza        beklenen=401 alınan=401 [GEÇTİ] {"detail":"Invalid SuperNode authentication"}
+S2  imza başlıkları yok                      beklenen=401 alınan=401 [GEÇTİ] {"detail":"Invalid SuperNode authentication"}
+S3  10 dk önceki zaman damgası (replay)      beklenen=401 alınan=401 [GEÇTİ] {"detail":"Invalid SuperNode authentication"}

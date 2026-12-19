@@ -1,0 +1,18 @@
+P1   beklenen=KABUL sonuç=KABUL [GEÇTİ]
+     istemci: bağlantı kuruldu
+     openssl: Protocol version: TLSv1.3 Verification: OK 
+N1   beklenen=RED   sonuç=RED   [GEÇTİ]
+     istemci: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)
+     openssl: verify error:num=20:unable to get local issuer certificate 
+N2   beklenen=RED   sonuç=RED   [GEÇTİ]
+     istemci: CERTIFICATE_VERIFY_FAILED] certificate verify failed: IP address mismatch, certificate is not valid for 
+     openssl: verify error:num=64:IP address mismatch 
+N3   beklenen=RED   sonuç=RED   [GEÇTİ]
+     istemci: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)
+     openssl: Protocol version: TLSv1.3 Verification: OK 
+N4   beklenen=RED   sonuç=RED   [GEÇTİ]
+     istemci: Connection reset by peer (Exit Code 305: SuperLink bağlantısı kurulamadı)
+     openssl: Protocol version: TLSv1.3 Verification: OK 
+=== Protokol sürümleri ===
+  tls1_3  -> Protocol version: TLSv1.3 Ciphersuite: TLS_AES_256_GCM_SHA384 
+  tls1_2  -> Protocol version: TLSv1.2 Ciphersuite: ECDHE-ECDSA-AES256-GCM-SHA384 

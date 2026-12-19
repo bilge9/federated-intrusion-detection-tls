@@ -1,0 +1,690 @@
+>> SuperLink: 127.0.0.1:9092 (tls, sertifika: sunucu.crt, kimlik doğrulama: acik)
+[92mINFO [0m:      Starting Flower SuperLink
+[92mINFO [0m:      Starting the SuperLink Runtime HTTP API on 127.0.0.1:9092.
+[92mINFO [0m:      Starting the SuperLink Control HTTP API on 127.0.0.1:9092.
+[92mINFO [0m:      Starting the SuperLink Fleet HTTP API on 127.0.0.1:9092.
+2026-12-10T18:57:29.306Z INFO [uvicorn.error] Started server process [5944]
+2026-12-10T18:57:29.306Z INFO [uvicorn.error] Waiting for application startup.
+[92mINFO [0m:      FastAPI lifespan: startup
+[92mINFO [0m:      SuperLinkLifespan: start
+2026-12-10T18:57:29.307Z INFO [uvicorn.error] Application startup complete.
+2026-12-10T18:57:29.308Z INFO [uvicorn.error] Uvicorn running on https://127.0.0.1:9092 (Press CTRL+C to quit)
+[92mINFO [0m:      Starting Flower SuperExec
+2026-12-10T18:57:30.105Z INFO [uvicorn.access] 127.0.0.1:33390 - "POST /v1/control/list-nodes HTTP/1.1" 200
+2026-12-10T18:57:32.786Z INFO [uvicorn.access] 127.0.0.1:33416 - "POST /v1/control/list-nodes HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.ActivateNode] Activated node_id=10877517132883629284
+[92mINFO [0m:      [Fleet.ActivateNode] Activated node_id=5941289362145461626
+2026-12-10T18:57:33.365Z INFO [uvicorn.access] 127.0.0.1:33428 - "POST /v1/fleet/activate-node HTTP/1.1" 200
+2026-12-10T18:57:33.365Z INFO [uvicorn.access] 127.0.0.1:33426 - "POST /v1/fleet/activate-node HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.ActivateNode] Activated node_id=14102553471442497331
+[92mINFO [0m:      [Fleet.ActivateNode] Activated node_id=17153498297892732662
+2026-12-10T18:57:33.368Z INFO [uvicorn.access] 127.0.0.1:33452 - "POST /v1/fleet/activate-node HTTP/1.1" 200
+2026-12-10T18:57:33.369Z INFO [uvicorn.access] 127.0.0.1:33430 - "POST /v1/fleet/activate-node HTTP/1.1" 200
+2026-12-10T18:57:34.441Z INFO [uvicorn.access] 127.0.0.1:39262 - "POST /v1/control/list-nodes HTTP/1.1" 200
+2026-12-10T18:57:39.645Z INFO [uvicorn.access] 127.0.0.1:39276 - "POST /v1/control/start-run HTTP/1.1" 200
+2026-12-10T18:57:39.653Z INFO [uvicorn.access] 127.0.0.1:39276 - "POST /v1/control/stream-logs HTTP/1.1" 200
+[92mINFO [0m:      Started task 10849379135285635993 of run 14680148763484301048
+2026-12-10T18:57:40.974Z INFO [uvicorn.access] 127.0.0.1:39294 - "POST /v1/runtime/pull-task-input HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=14680148763484301048
+2026-12-10T18:57:45.582Z INFO [uvicorn.access] 127.0.0.1:33452 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=14680148763484301048
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=14680148763484301048
+2026-12-10T18:57:45.609Z INFO [uvicorn.access] 127.0.0.1:33452 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+2026-12-10T18:57:45.614Z INFO [uvicorn.access] 127.0.0.1:33430 - "POST /v1/fleet/get-run HTTP/1.1" 200
+2026-12-10T18:57:45.625Z INFO [uvicorn.access] 127.0.0.1:33426 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=14680148763484301048
+2026-12-10T18:57:45.669Z INFO [uvicorn.access] 127.0.0.1:33430 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+2026-12-10T18:57:45.682Z INFO [uvicorn.access] 127.0.0.1:33426 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+2026-12-10T18:57:45.700Z INFO [uvicorn.access] 127.0.0.1:33428 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T18:57:45.787Z INFO [uvicorn.access] 127.0.0.1:33428 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      Finished task 10849379135285635993 of run 14680148763484301048
+2026-12-10T19:00:09.221Z INFO [uvicorn.access] 127.0.0.1:39288 - "POST /v1/runtime/push-task-output HTTP/1.1" 200
+2026-12-10T19:00:14.725Z INFO [uvicorn.access] 127.0.0.1:52194 - "POST /v1/control/start-run HTTP/1.1" 200
+2026-12-10T19:00:14.731Z INFO [uvicorn.access] 127.0.0.1:52194 - "POST /v1/control/stream-logs HTTP/1.1" 200
+[92mINFO [0m:      Started task 17339382691486510752 of run 9670496110449344792
+2026-12-10T19:00:16.154Z INFO [uvicorn.access] 127.0.0.1:52224 - "POST /v1/runtime/pull-task-input HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=9670496110449344792
+2026-12-10T19:00:18.406Z INFO [uvicorn.access] 127.0.0.1:40148 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:00:18.448Z INFO [uvicorn.access] 127.0.0.1:40148 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=9670496110449344792
+2026-12-10T19:00:19.138Z INFO [uvicorn.access] 127.0.0.1:47986 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:00:19.152Z INFO [uvicorn.access] 127.0.0.1:47986 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=9670496110449344792
+2026-12-10T19:00:19.294Z INFO [uvicorn.access] 127.0.0.1:49544 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:00:19.302Z INFO [uvicorn.access] 127.0.0.1:49544 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=9670496110449344792
+2026-12-10T19:00:19.430Z INFO [uvicorn.access] 127.0.0.1:47938 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:00:19.437Z INFO [uvicorn.access] 127.0.0.1:47938 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      Finished task 17339382691486510752 of run 9670496110449344792
+2026-12-10T19:02:29.473Z INFO [uvicorn.access] 127.0.0.1:52208 - "POST /v1/runtime/push-task-output HTTP/1.1" 200
+2026-12-10T19:02:34.810Z INFO [uvicorn.access] 127.0.0.1:45818 - "POST /v1/control/start-run HTTP/1.1" 200
+2026-12-10T19:02:34.816Z INFO [uvicorn.access] 127.0.0.1:45818 - "POST /v1/control/stream-logs HTTP/1.1" 200
+[92mINFO [0m:      Started task 1476008575984506319 of run 16887314860278872399
+2026-12-10T19:02:35.548Z INFO [uvicorn.access] 127.0.0.1:45842 - "POST /v1/runtime/pull-task-input HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=16887314860278872399
+2026-12-10T19:02:37.920Z INFO [uvicorn.access] 127.0.0.1:52540 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:02:37.927Z INFO [uvicorn.access] 127.0.0.1:52540 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=16887314860278872399
+2026-12-10T19:02:38.640Z INFO [uvicorn.access] 127.0.0.1:52512 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:02:38.648Z INFO [uvicorn.access] 127.0.0.1:52512 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=16887314860278872399
+2026-12-10T19:02:39.812Z INFO [uvicorn.access] 127.0.0.1:60988 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:02:39.822Z INFO [uvicorn.access] 127.0.0.1:60988 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=16887314860278872399
+2026-12-10T19:02:39.884Z INFO [uvicorn.access] 127.0.0.1:60976 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:02:39.906Z INFO [uvicorn.access] 127.0.0.1:60976 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      Finished task 1476008575984506319 of run 16887314860278872399
+2026-12-10T19:04:27.881Z INFO [uvicorn.access] 127.0.0.1:45826 - "POST /v1/runtime/push-task-output HTTP/1.1" 200
+2026-12-10T19:04:33.209Z INFO [uvicorn.access] 127.0.0.1:58076 - "POST /v1/control/start-run HTTP/1.1" 200
+2026-12-10T19:04:33.215Z INFO [uvicorn.access] 127.0.0.1:58076 - "POST /v1/control/stream-logs HTTP/1.1" 200
+[92mINFO [0m:      Started task 2586572958416214022 of run 2724262071729156822
+2026-12-10T19:04:34.789Z INFO [uvicorn.access] 127.0.0.1:37158 - "POST /v1/runtime/pull-task-input HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=2724262071729156822
+2026-12-10T19:04:37.598Z INFO [uvicorn.access] 127.0.0.1:33100 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:04:37.607Z INFO [uvicorn.access] 127.0.0.1:33100 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=2724262071729156822
+2026-12-10T19:04:37.926Z INFO [uvicorn.access] 127.0.0.1:59010 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:04:37.934Z INFO [uvicorn.access] 127.0.0.1:59010 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=2724262071729156822
+2026-12-10T19:04:38.116Z INFO [uvicorn.access] 127.0.0.1:58034 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:04:38.129Z INFO [uvicorn.access] 127.0.0.1:58034 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=2724262071729156822
+2026-12-10T19:04:38.251Z INFO [uvicorn.access] 127.0.0.1:54772 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:04:38.260Z INFO [uvicorn.access] 127.0.0.1:54772 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      Finished task 2586572958416214022 of run 2724262071729156822
+2026-12-10T19:06:35.719Z INFO [uvicorn.access] 127.0.0.1:37150 - "POST /v1/runtime/push-task-output HTTP/1.1" 200
+2026-12-10T19:06:41.190Z INFO [uvicorn.access] 127.0.0.1:42120 - "POST /v1/control/start-run HTTP/1.1" 200
+2026-12-10T19:06:41.195Z INFO [uvicorn.access] 127.0.0.1:42120 - "POST /v1/control/stream-logs HTTP/1.1" 200
+[92mINFO [0m:      Started task 345376713147936422 of run 3944802117026428443
+2026-12-10T19:06:42.447Z INFO [uvicorn.access] 127.0.0.1:42140 - "POST /v1/runtime/pull-task-input HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=3944802117026428443
+2026-12-10T19:06:45.478Z INFO [uvicorn.access] 127.0.0.1:46018 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:06:45.489Z INFO [uvicorn.access] 127.0.0.1:46018 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=3944802117026428443
+2026-12-10T19:06:45.656Z INFO [uvicorn.access] 127.0.0.1:46022 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=3944802117026428443
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:06:45.682Z INFO [uvicorn.access] 127.0.0.1:45990 - "POST /v1/fleet/get-run HTTP/1.1" 200
+2026-12-10T19:06:45.698Z INFO [uvicorn.access] 127.0.0.1:46022 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:06:45.737Z INFO [uvicorn.access] 127.0.0.1:45990 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=3944802117026428443
+2026-12-10T19:06:47.273Z INFO [uvicorn.access] 127.0.0.1:45964 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:06:47.284Z INFO [uvicorn.access] 127.0.0.1:45964 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      Finished task 345376713147936422 of run 3944802117026428443
+2026-12-10T19:08:57.493Z INFO [uvicorn.access] 127.0.0.1:42128 - "POST /v1/runtime/push-task-output HTTP/1.1" 200
+2026-12-10T19:09:02.703Z INFO [uvicorn.access] 127.0.0.1:53144 - "POST /v1/control/start-run HTTP/1.1" 200
+2026-12-10T19:09:02.708Z INFO [uvicorn.access] 127.0.0.1:53144 - "POST /v1/control/stream-logs HTTP/1.1" 200
+[92mINFO [0m:      Started task 750429742539673040 of run 4384156460123744655
+2026-12-10T19:09:03.857Z INFO [uvicorn.access] 127.0.0.1:47722 - "POST /v1/runtime/pull-task-input HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=4384156460123744655
+2026-12-10T19:09:06.013Z INFO [uvicorn.access] 127.0.0.1:35864 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:09:06.035Z INFO [uvicorn.access] 127.0.0.1:35864 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=4384156460123744655
+2026-12-10T19:09:06.080Z INFO [uvicorn.access] 127.0.0.1:35858 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:09:06.144Z INFO [uvicorn.access] 127.0.0.1:35858 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=4384156460123744655
+2026-12-10T19:09:06.283Z INFO [uvicorn.access] 127.0.0.1:35826 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:09:06.343Z INFO [uvicorn.access] 127.0.0.1:35826 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=4384156460123744655
+2026-12-10T19:09:06.490Z INFO [uvicorn.access] 127.0.0.1:35870 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:09:06.594Z INFO [uvicorn.access] 127.0.0.1:35870 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      Finished task 750429742539673040 of run 4384156460123744655
+2026-12-10T19:10:55.247Z INFO [uvicorn.access] 127.0.0.1:47720 - "POST /v1/runtime/push-task-output HTTP/1.1" 200
+2026-12-10T19:11:00.447Z INFO [uvicorn.access] 127.0.0.1:42938 - "POST /v1/control/start-run HTTP/1.1" 200
+2026-12-10T19:11:00.453Z INFO [uvicorn.access] 127.0.0.1:42938 - "POST /v1/control/stream-logs HTTP/1.1" 200
+[92mINFO [0m:      Started task 18109358796524606246 of run 3626670423094295912
+2026-12-10T19:11:01.681Z INFO [uvicorn.access] 127.0.0.1:42942 - "POST /v1/runtime/pull-task-input HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=3626670423094295912
+2026-12-10T19:11:04.079Z INFO [uvicorn.access] 127.0.0.1:60798 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:11:04.087Z INFO [uvicorn.access] 127.0.0.1:60798 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=3626670423094295912
+2026-12-10T19:11:05.727Z INFO [uvicorn.access] 127.0.0.1:60820 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=3626670423094295912
+2026-12-10T19:11:05.740Z INFO [uvicorn.access] 127.0.0.1:60820 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+2026-12-10T19:11:05.742Z INFO [uvicorn.access] 127.0.0.1:50708 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:11:05.760Z INFO [uvicorn.access] 127.0.0.1:50708 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=3626670423094295912
+2026-12-10T19:11:06.193Z INFO [uvicorn.access] 127.0.0.1:57572 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:11:06.201Z INFO [uvicorn.access] 127.0.0.1:57572 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      Finished task 18109358796524606246 of run 3626670423094295912
+2026-12-10T19:13:13.021Z INFO [uvicorn.access] 127.0.0.1:42952 - "POST /v1/runtime/push-task-output HTTP/1.1" 200
+2026-12-10T19:13:18.388Z INFO [uvicorn.access] 127.0.0.1:48420 - "POST /v1/control/start-run HTTP/1.1" 200
+2026-12-10T19:13:18.394Z INFO [uvicorn.access] 127.0.0.1:48420 - "POST /v1/control/stream-logs HTTP/1.1" 200
+[92mINFO [0m:      Started task 2737164316706152997 of run 15087213778572084210
+2026-12-10T19:13:19.968Z INFO [uvicorn.access] 127.0.0.1:48448 - "POST /v1/runtime/pull-task-input HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=15087213778572084210
+2026-12-10T19:13:22.571Z INFO [uvicorn.access] 127.0.0.1:57206 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:13:22.584Z INFO [uvicorn.access] 127.0.0.1:57206 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=15087213778572084210
+2026-12-10T19:13:22.761Z INFO [uvicorn.access] 127.0.0.1:57244 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:13:22.786Z INFO [uvicorn.access] 127.0.0.1:57244 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=15087213778572084210
+2026-12-10T19:13:23.064Z INFO [uvicorn.access] 127.0.0.1:57216 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:13:23.079Z INFO [uvicorn.access] 127.0.0.1:57216 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=15087213778572084210
+2026-12-10T19:13:24.332Z INFO [uvicorn.access] 127.0.0.1:37376 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:13:24.341Z INFO [uvicorn.access] 127.0.0.1:37376 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      Finished task 2737164316706152997 of run 15087213778572084210
+2026-12-10T19:15:16.336Z INFO [uvicorn.access] 127.0.0.1:48432 - "POST /v1/runtime/push-task-output HTTP/1.1" 200
+2026-12-10T19:15:21.420Z INFO [uvicorn.access] 127.0.0.1:43268 - "POST /v1/control/start-run HTTP/1.1" 200
+2026-12-10T19:15:21.425Z INFO [uvicorn.access] 127.0.0.1:43268 - "POST /v1/control/stream-logs HTTP/1.1" 200
+[92mINFO [0m:      Started task 7115198260296000510 of run 11431645801093588902
+2026-12-10T19:15:22.684Z INFO [uvicorn.access] 127.0.0.1:43280 - "POST /v1/runtime/pull-task-input HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=11431645801093588902
+2026-12-10T19:15:26.059Z INFO [uvicorn.access] 127.0.0.1:47290 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:15:26.078Z INFO [uvicorn.access] 127.0.0.1:47290 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=11431645801093588902
+2026-12-10T19:15:26.265Z INFO [uvicorn.access] 127.0.0.1:43212 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:15:26.284Z INFO [uvicorn.access] 127.0.0.1:43212 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=11431645801093588902
+2026-12-10T19:15:26.352Z INFO [uvicorn.access] 127.0.0.1:45140 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:15:26.375Z INFO [uvicorn.access] 127.0.0.1:45140 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=11431645801093588902
+2026-12-10T19:15:26.491Z INFO [uvicorn.access] 127.0.0.1:43244 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:15:26.507Z INFO [uvicorn.access] 127.0.0.1:43244 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      Finished task 7115198260296000510 of run 11431645801093588902
+2026-12-10T19:17:05.924Z INFO [uvicorn.access] 127.0.0.1:43270 - "POST /v1/runtime/push-task-output HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.DeactivateNode] Deactivated node_id=17153498297892732662
+2026-12-10T19:17:06.279Z INFO [uvicorn.access] 127.0.0.1:50658 - "POST /v1/fleet/deactivate-node HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.DeactivateNode] Deactivated node_id=5941289362145461626
+2026-12-10T19:17:06.287Z INFO [uvicorn.access] 127.0.0.1:53910 - "POST /v1/fleet/deactivate-node HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.DeactivateNode] Deactivated node_id=10877517132883629284
+2026-12-10T19:17:06.317Z INFO [uvicorn.access] 127.0.0.1:50610 - "POST /v1/fleet/deactivate-node HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.DeactivateNode] Deactivated node_id=14102553471442497331
+2026-12-10T19:17:06.355Z INFO [uvicorn.access] 127.0.0.1:50656 - "POST /v1/fleet/deactivate-node HTTP/1.1" 200
+2026-12-10T19:17:09.217Z INFO [uvicorn.access] 127.0.0.1:60272 - "POST /v1/control/list-nodes HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.ActivateNode] Activated node_id=5941289362145461626
+2026-12-10T19:17:09.597Z INFO [uvicorn.access] 127.0.0.1:60280 - "POST /v1/fleet/activate-node HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.ActivateNode] Activated node_id=10877517132883629284
+2026-12-10T19:17:09.751Z INFO [uvicorn.access] 127.0.0.1:60288 - "POST /v1/fleet/activate-node HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.ActivateNode] Activated node_id=17153498297892732662
+2026-12-10T19:17:09.765Z INFO [uvicorn.access] 127.0.0.1:60324 - "POST /v1/fleet/activate-node HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.ActivateNode] Activated node_id=14102553471442497331
+2026-12-10T19:17:09.767Z INFO [uvicorn.access] 127.0.0.1:60302 - "POST /v1/fleet/activate-node HTTP/1.1" 200
+2026-12-10T19:17:10.798Z INFO [uvicorn.access] 127.0.0.1:60364 - "POST /v1/control/list-nodes HTTP/1.1" 200
+2026-12-10T19:17:15.744Z INFO [uvicorn.access] 127.0.0.1:52930 - "POST /v1/control/start-run HTTP/1.1" 200
+2026-12-10T19:17:15.750Z INFO [uvicorn.access] 127.0.0.1:52930 - "POST /v1/control/stream-logs HTTP/1.1" 200
+[92mINFO [0m:      Started task 12916488002901457629 of run 10476596445178579540
+2026-12-10T19:17:16.762Z INFO [uvicorn.access] 127.0.0.1:52948 - "POST /v1/runtime/pull-task-input HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=10476596445178579540
+2026-12-10T19:17:18.939Z INFO [uvicorn.access] 127.0.0.1:60280 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=10476596445178579540
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=10476596445178579540
+2026-12-10T19:17:18.987Z INFO [uvicorn.access] 127.0.0.1:60324 - "POST /v1/fleet/get-run HTTP/1.1" 200
+2026-12-10T19:17:18.989Z INFO [uvicorn.access] 127.0.0.1:60288 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:17:19.018Z INFO [uvicorn.access] 127.0.0.1:60280 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+2026-12-10T19:17:19.035Z INFO [uvicorn.access] 127.0.0.1:60288 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+2026-12-10T19:17:19.038Z INFO [uvicorn.access] 127.0.0.1:60324 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=10476596445178579540
+2026-12-10T19:17:19.112Z INFO [uvicorn.access] 127.0.0.1:60302 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:17:19.210Z INFO [uvicorn.access] 127.0.0.1:60302 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      Finished task 12916488002901457629 of run 10476596445178579540
+2026-12-10T19:18:44.157Z INFO [uvicorn.access] 127.0.0.1:52940 - "POST /v1/runtime/push-task-output HTTP/1.1" 200
+2026-12-10T19:18:49.649Z INFO [uvicorn.access] 127.0.0.1:53926 - "POST /v1/control/start-run HTTP/1.1" 200
+2026-12-10T19:18:49.655Z INFO [uvicorn.access] 127.0.0.1:53926 - "POST /v1/control/stream-logs HTTP/1.1" 200
+[92mINFO [0m:      Started task 360999511782532674 of run 3230384439418610591
+2026-12-10T19:18:50.485Z INFO [uvicorn.access] 127.0.0.1:53938 - "POST /v1/runtime/pull-task-input HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=3230384439418610591
+2026-12-10T19:18:53.186Z INFO [uvicorn.access] 127.0.0.1:54300 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:18:53.193Z INFO [uvicorn.access] 127.0.0.1:54300 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=3230384439418610591
+2026-12-10T19:18:54.003Z INFO [uvicorn.access] 127.0.0.1:54308 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:18:54.011Z INFO [uvicorn.access] 127.0.0.1:54308 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=3230384439418610591
+2026-12-10T19:18:55.277Z INFO [uvicorn.access] 127.0.0.1:44792 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=3230384439418610591
+2026-12-10T19:18:55.282Z INFO [uvicorn.access] 127.0.0.1:34274 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:18:55.290Z INFO [uvicorn.access] 127.0.0.1:44792 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+2026-12-10T19:18:55.296Z INFO [uvicorn.access] 127.0.0.1:34274 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      Finished task 360999511782532674 of run 3230384439418610591
+2026-12-10T19:20:24.847Z INFO [uvicorn.access] 127.0.0.1:53936 - "POST /v1/runtime/push-task-output HTTP/1.1" 200
+2026-12-10T19:20:30.216Z INFO [uvicorn.access] 127.0.0.1:51526 - "POST /v1/control/start-run HTTP/1.1" 200
+2026-12-10T19:20:30.222Z INFO [uvicorn.access] 127.0.0.1:51526 - "POST /v1/control/stream-logs HTTP/1.1" 200
+[92mINFO [0m:      Started task 12869911583095088276 of run 11749768019402614429
+2026-12-10T19:20:31.394Z INFO [uvicorn.access] 127.0.0.1:51530 - "POST /v1/runtime/pull-task-input HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=11749768019402614429
+2026-12-10T19:20:33.540Z INFO [uvicorn.access] 127.0.0.1:46316 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:20:33.547Z INFO [uvicorn.access] 127.0.0.1:46316 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=11749768019402614429
+2026-12-10T19:20:33.729Z INFO [uvicorn.access] 127.0.0.1:46294 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:20:33.769Z INFO [uvicorn.access] 127.0.0.1:46294 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=11749768019402614429
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=11749768019402614429
+2026-12-10T19:20:34.730Z INFO [uvicorn.access] 127.0.0.1:46268 - "POST /v1/fleet/get-run HTTP/1.1" 200
+2026-12-10T19:20:34.736Z INFO [uvicorn.access] 127.0.0.1:51788 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:20:34.745Z INFO [uvicorn.access] 127.0.0.1:46268 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:20:34.754Z INFO [uvicorn.access] 127.0.0.1:51788 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      Finished task 12869911583095088276 of run 11749768019402614429
+2026-12-10T19:22:19.196Z INFO [uvicorn.access] 127.0.0.1:51534 - "POST /v1/runtime/push-task-output HTTP/1.1" 200
+2026-12-10T19:22:24.732Z INFO [uvicorn.access] 127.0.0.1:44044 - "POST /v1/control/start-run HTTP/1.1" 200
+2026-12-10T19:22:24.737Z INFO [uvicorn.access] 127.0.0.1:44044 - "POST /v1/control/stream-logs HTTP/1.1" 200
+[92mINFO [0m:      Started task 10622373337810473574 of run 5945394130643255936
+2026-12-10T19:22:26.157Z INFO [uvicorn.access] 127.0.0.1:44060 - "POST /v1/runtime/pull-task-input HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=5945394130643255936
+2026-12-10T19:22:28.409Z INFO [uvicorn.access] 127.0.0.1:42890 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:22:28.416Z INFO [uvicorn.access] 127.0.0.1:42890 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=5945394130643255936
+2026-12-10T19:22:28.852Z INFO [uvicorn.access] 127.0.0.1:36306 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:22:28.859Z INFO [uvicorn.access] 127.0.0.1:36306 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=5945394130643255936
+2026-12-10T19:22:29.010Z INFO [uvicorn.access] 127.0.0.1:36316 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:22:29.059Z INFO [uvicorn.access] 127.0.0.1:36316 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=5945394130643255936
+2026-12-10T19:22:29.757Z INFO [uvicorn.access] 127.0.0.1:42226 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:22:29.769Z INFO [uvicorn.access] 127.0.0.1:42226 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      Finished task 10622373337810473574 of run 5945394130643255936
+2026-12-10T19:24:33.764Z INFO [uvicorn.access] 127.0.0.1:44062 - "POST /v1/runtime/push-task-output HTTP/1.1" 200
+2026-12-10T19:24:38.999Z INFO [uvicorn.access] 127.0.0.1:41754 - "POST /v1/control/start-run HTTP/1.1" 200
+2026-12-10T19:24:39.005Z INFO [uvicorn.access] 127.0.0.1:41754 - "POST /v1/control/stream-logs HTTP/1.1" 200
+[92mINFO [0m:      Started task 14187273750691571461 of run 6878049383591388601
+2026-12-10T19:24:40.218Z INFO [uvicorn.access] 127.0.0.1:41766 - "POST /v1/runtime/pull-task-input HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=6878049383591388601
+2026-12-10T19:24:42.252Z INFO [uvicorn.access] 127.0.0.1:55372 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:24:42.292Z INFO [uvicorn.access] 127.0.0.1:55372 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=6878049383591388601
+2026-12-10T19:24:42.517Z INFO [uvicorn.access] 127.0.0.1:55382 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:24:42.543Z INFO [uvicorn.access] 127.0.0.1:55382 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=6878049383591388601
+2026-12-10T19:24:43.918Z INFO [uvicorn.access] 127.0.0.1:34462 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:24:43.926Z INFO [uvicorn.access] 127.0.0.1:34462 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=6878049383591388601
+2026-12-10T19:24:44.356Z INFO [uvicorn.access] 127.0.0.1:34486 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:24:44.363Z INFO [uvicorn.access] 127.0.0.1:34486 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      Finished task 14187273750691571461 of run 6878049383591388601
+2026-12-10T19:26:40.915Z INFO [uvicorn.access] 127.0.0.1:41760 - "POST /v1/runtime/push-task-output HTTP/1.1" 200
+2026-12-10T19:26:46.372Z INFO [uvicorn.access] 127.0.0.1:56586 - "POST /v1/control/start-run HTTP/1.1" 200
+2026-12-10T19:26:46.377Z INFO [uvicorn.access] 127.0.0.1:56586 - "POST /v1/control/stream-logs HTTP/1.1" 200
+[92mINFO [0m:      Started task 7890855063777907704 of run 16913848485266731051
+2026-12-10T19:26:47.264Z INFO [uvicorn.access] 127.0.0.1:56592 - "POST /v1/runtime/pull-task-input HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=16913848485266731051
+2026-12-10T19:26:50.322Z INFO [uvicorn.access] 127.0.0.1:41582 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:26:50.346Z INFO [uvicorn.access] 127.0.0.1:41582 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=16913848485266731051
+2026-12-10T19:26:50.432Z INFO [uvicorn.access] 127.0.0.1:41564 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=16913848485266731051
+2026-12-10T19:26:50.535Z INFO [uvicorn.access] 127.0.0.1:41564 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+2026-12-10T19:26:50.566Z INFO [uvicorn.access] 127.0.0.1:53772 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=16913848485266731051
+2026-12-10T19:26:50.654Z INFO [uvicorn.access] 127.0.0.1:53736 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:26:50.688Z INFO [uvicorn.access] 127.0.0.1:53736 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+2026-12-10T19:26:50.739Z INFO [uvicorn.access] 127.0.0.1:53772 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      Finished task 7890855063777907704 of run 16913848485266731051
+2026-12-10T19:28:54.707Z INFO [uvicorn.access] 127.0.0.1:56594 - "POST /v1/runtime/push-task-output HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.DeactivateNode] Deactivated node_id=17153498297892732662
+2026-12-10T19:28:55.109Z INFO [uvicorn.access] 127.0.0.1:34032 - "POST /v1/fleet/deactivate-node HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.DeactivateNode] Deactivated node_id=10877517132883629284
+2026-12-10T19:28:55.114Z INFO [uvicorn.access] 127.0.0.1:33990 - "POST /v1/fleet/deactivate-node HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.DeactivateNode] Deactivated node_id=14102553471442497331
+2026-12-10T19:28:55.145Z INFO [uvicorn.access] 127.0.0.1:35764 - "POST /v1/fleet/deactivate-node HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.DeactivateNode] Deactivated node_id=5941289362145461626
+2026-12-10T19:28:55.172Z INFO [uvicorn.access] 127.0.0.1:34010 - "POST /v1/fleet/deactivate-node HTTP/1.1" 200
+2026-12-10T19:28:58.060Z INFO [uvicorn.access] 127.0.0.1:44864 - "POST /v1/control/list-nodes HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.ActivateNode] Activated node_id=17153498297892732662
+2026-12-10T19:28:58.443Z INFO [uvicorn.access] 127.0.0.1:44904 - "POST /v1/fleet/activate-node HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.ActivateNode] Activated node_id=10877517132883629284
+2026-12-10T19:28:58.447Z INFO [uvicorn.access] 127.0.0.1:44880 - "POST /v1/fleet/activate-node HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.ActivateNode] Activated node_id=14102553471442497331
+2026-12-10T19:28:58.461Z INFO [uvicorn.access] 127.0.0.1:44894 - "POST /v1/fleet/activate-node HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.ActivateNode] Activated node_id=5941289362145461626
+2026-12-10T19:28:58.521Z INFO [uvicorn.access] 127.0.0.1:44908 - "POST /v1/fleet/activate-node HTTP/1.1" 200
+2026-12-10T19:28:59.652Z INFO [uvicorn.access] 127.0.0.1:44942 - "POST /v1/control/list-nodes HTTP/1.1" 200
+2026-12-10T19:29:04.696Z INFO [uvicorn.access] 127.0.0.1:53610 - "POST /v1/control/start-run HTTP/1.1" 200
+2026-12-10T19:29:04.702Z INFO [uvicorn.access] 127.0.0.1:53610 - "POST /v1/control/stream-logs HTTP/1.1" 200
+[92mINFO [0m:      Started task 15934118242590315839 of run 2689938823669311772
+2026-12-10T19:29:05.458Z INFO [uvicorn.access] 127.0.0.1:53626 - "POST /v1/runtime/pull-task-input HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=2689938823669311772
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=2689938823669311772
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=2689938823669311772
+2026-12-10T19:29:07.820Z INFO [uvicorn.access] 127.0.0.1:44908 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=2689938823669311772
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:29:07.846Z INFO [uvicorn.access] 127.0.0.1:44904 - "POST /v1/fleet/get-run HTTP/1.1" 200
+2026-12-10T19:29:07.869Z INFO [uvicorn.access] 127.0.0.1:44880 - "POST /v1/fleet/get-run HTTP/1.1" 200
+2026-12-10T19:29:07.872Z INFO [uvicorn.access] 127.0.0.1:44894 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:29:07.906Z INFO [uvicorn.access] 127.0.0.1:44908 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:29:07.939Z INFO [uvicorn.access] 127.0.0.1:44894 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+2026-12-10T19:29:07.955Z INFO [uvicorn.access] 127.0.0.1:44880 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+2026-12-10T19:29:08.017Z INFO [uvicorn.access] 127.0.0.1:44904 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      Finished task 15934118242590315839 of run 2689938823669311772
+2026-12-10T19:31:59.367Z INFO [uvicorn.access] 127.0.0.1:53618 - "POST /v1/runtime/push-task-output HTTP/1.1" 200
+2026-12-10T19:32:04.531Z INFO [uvicorn.access] 127.0.0.1:37350 - "POST /v1/control/start-run HTTP/1.1" 200
+2026-12-10T19:32:04.538Z INFO [uvicorn.access] 127.0.0.1:37350 - "POST /v1/control/stream-logs HTTP/1.1" 200
+[92mINFO [0m:      Started task 3907675006329873929 of run 13638378014524758835
+2026-12-10T19:32:06.227Z INFO [uvicorn.access] 127.0.0.1:37372 - "POST /v1/runtime/pull-task-input HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=13638378014524758835
+2026-12-10T19:32:08.478Z INFO [uvicorn.access] 127.0.0.1:44760 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:32:08.495Z INFO [uvicorn.access] 127.0.0.1:44760 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=13638378014524758835
+2026-12-10T19:32:09.414Z INFO [uvicorn.access] 127.0.0.1:34750 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:32:09.427Z INFO [uvicorn.access] 127.0.0.1:34750 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=13638378014524758835
+2026-12-10T19:32:09.492Z INFO [uvicorn.access] 127.0.0.1:44792 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:32:09.514Z INFO [uvicorn.access] 127.0.0.1:44792 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=13638378014524758835
+2026-12-10T19:32:09.551Z INFO [uvicorn.access] 127.0.0.1:44782 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:32:09.601Z INFO [uvicorn.access] 127.0.0.1:44782 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      Finished task 3907675006329873929 of run 13638378014524758835
+2026-12-10T19:33:48.187Z INFO [uvicorn.access] 127.0.0.1:37362 - "POST /v1/runtime/push-task-output HTTP/1.1" 200
+2026-12-10T19:33:53.456Z INFO [uvicorn.access] 127.0.0.1:42842 - "POST /v1/control/start-run HTTP/1.1" 200
+2026-12-10T19:33:53.465Z INFO [uvicorn.access] 127.0.0.1:42842 - "POST /v1/control/stream-logs HTTP/1.1" 200
+[92mINFO [0m:      Started task 12967678336466201075 of run 17241713028445122627
+2026-12-10T19:33:55.062Z INFO [uvicorn.access] 127.0.0.1:32986 - "POST /v1/runtime/pull-task-input HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=17241713028445122627
+2026-12-10T19:33:57.910Z INFO [uvicorn.access] 127.0.0.1:39390 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:33:57.922Z INFO [uvicorn.access] 127.0.0.1:39390 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=17241713028445122627
+2026-12-10T19:33:57.956Z INFO [uvicorn.access] 127.0.0.1:54154 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:33:57.977Z INFO [uvicorn.access] 127.0.0.1:54154 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=17241713028445122627
+2026-12-10T19:33:59.162Z INFO [uvicorn.access] 127.0.0.1:54180 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:33:59.173Z INFO [uvicorn.access] 127.0.0.1:54180 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=17241713028445122627
+2026-12-10T19:33:59.647Z INFO [uvicorn.access] 127.0.0.1:54168 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:33:59.654Z INFO [uvicorn.access] 127.0.0.1:54168 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      Finished task 12967678336466201075 of run 17241713028445122627
+2026-12-10T19:35:39.849Z INFO [uvicorn.access] 127.0.0.1:32988 - "POST /v1/runtime/push-task-output HTTP/1.1" 200
+2026-12-10T19:35:44.953Z INFO [uvicorn.access] 127.0.0.1:42332 - "POST /v1/control/start-run HTTP/1.1" 200
+2026-12-10T19:35:44.958Z INFO [uvicorn.access] 127.0.0.1:42332 - "POST /v1/control/stream-logs HTTP/1.1" 200
+[92mINFO [0m:      Started task 1148980617280950825 of run 16060341715236193652
+2026-12-10T19:35:46.073Z INFO [uvicorn.access] 127.0.0.1:42354 - "POST /v1/runtime/pull-task-input HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=16060341715236193652
+2026-12-10T19:35:49.057Z INFO [uvicorn.access] 127.0.0.1:44240 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:35:49.064Z INFO [uvicorn.access] 127.0.0.1:44240 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=16060341715236193652
+2026-12-10T19:35:49.342Z INFO [uvicorn.access] 127.0.0.1:44258 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:35:49.351Z INFO [uvicorn.access] 127.0.0.1:44258 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=16060341715236193652
+2026-12-10T19:35:49.716Z INFO [uvicorn.access] 127.0.0.1:38884 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:35:49.722Z INFO [uvicorn.access] 127.0.0.1:38884 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=16060341715236193652
+2026-12-10T19:35:51.003Z INFO [uvicorn.access] 127.0.0.1:44226 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:35:51.010Z INFO [uvicorn.access] 127.0.0.1:44226 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      Finished task 1148980617280950825 of run 16060341715236193652
+2026-12-10T19:37:24.004Z INFO [uvicorn.access] 127.0.0.1:42342 - "POST /v1/runtime/push-task-output HTTP/1.1" 200
+2026-12-10T19:37:29.487Z INFO [uvicorn.access] 127.0.0.1:51010 - "POST /v1/control/start-run HTTP/1.1" 200
+2026-12-10T19:37:29.493Z INFO [uvicorn.access] 127.0.0.1:51010 - "POST /v1/control/stream-logs HTTP/1.1" 200
+[92mINFO [0m:      Started task 12337630180528550591 of run 16960192618726254375
+2026-12-10T19:37:30.994Z INFO [uvicorn.access] 127.0.0.1:51022 - "POST /v1/runtime/pull-task-input HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=16960192618726254375
+2026-12-10T19:37:33.202Z INFO [uvicorn.access] 127.0.0.1:49366 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:37:33.221Z INFO [uvicorn.access] 127.0.0.1:49366 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=16960192618726254375
+2026-12-10T19:37:33.699Z INFO [uvicorn.access] 127.0.0.1:58924 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:37:33.706Z INFO [uvicorn.access] 127.0.0.1:58924 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=16960192618726254375
+2026-12-10T19:37:33.856Z INFO [uvicorn.access] 127.0.0.1:58938 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:37:33.870Z INFO [uvicorn.access] 127.0.0.1:58938 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=16960192618726254375
+2026-12-10T19:37:35.617Z INFO [uvicorn.access] 127.0.0.1:49060 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:37:35.625Z INFO [uvicorn.access] 127.0.0.1:49060 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      Finished task 12337630180528550591 of run 16960192618726254375
+2026-12-10T19:39:15.329Z INFO [uvicorn.access] 127.0.0.1:51038 - "POST /v1/runtime/push-task-output HTTP/1.1" 200
+2026-12-10T19:39:20.536Z INFO [uvicorn.access] 127.0.0.1:57740 - "POST /v1/control/start-run HTTP/1.1" 200
+2026-12-10T19:39:20.542Z INFO [uvicorn.access] 127.0.0.1:57740 - "POST /v1/control/stream-logs HTTP/1.1" 200
+[92mINFO [0m:      Started task 9267405575487655534 of run 7318796741640986821
+2026-12-10T19:39:21.351Z INFO [uvicorn.access] 127.0.0.1:57742 - "POST /v1/runtime/pull-task-input HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=7318796741640986821
+2026-12-10T19:39:25.143Z INFO [uvicorn.access] 127.0.0.1:50950 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:39:25.152Z INFO [uvicorn.access] 127.0.0.1:50950 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=7318796741640986821
+2026-12-10T19:39:25.500Z INFO [uvicorn.access] 127.0.0.1:40916 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:39:25.507Z INFO [uvicorn.access] 127.0.0.1:40916 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=7318796741640986821
+2026-12-10T19:39:25.606Z INFO [uvicorn.access] 127.0.0.1:40940 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:39:25.624Z INFO [uvicorn.access] 127.0.0.1:40940 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=7318796741640986821
+2026-12-10T19:39:25.926Z INFO [uvicorn.access] 127.0.0.1:52348 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:39:25.934Z INFO [uvicorn.access] 127.0.0.1:52348 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      Finished task 9267405575487655534 of run 7318796741640986821
+2026-12-10T19:41:05.781Z INFO [uvicorn.access] 127.0.0.1:57748 - "POST /v1/runtime/push-task-output HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.DeactivateNode] Deactivated node_id=14102553471442497331
+2026-12-10T19:41:06.386Z INFO [uvicorn.access] 127.0.0.1:51708 - "POST /v1/fleet/deactivate-node HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.DeactivateNode] Deactivated node_id=10877517132883629284
+2026-12-10T19:41:06.387Z INFO [uvicorn.access] 127.0.0.1:51728 - "POST /v1/fleet/deactivate-node HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.DeactivateNode] Deactivated node_id=5941289362145461626
+2026-12-10T19:41:06.397Z INFO [uvicorn.access] 127.0.0.1:51716 - "POST /v1/fleet/deactivate-node HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.DeactivateNode] Deactivated node_id=17153498297892732662
+2026-12-10T19:41:06.443Z INFO [uvicorn.access] 127.0.0.1:35608 - "POST /v1/fleet/deactivate-node HTTP/1.1" 200
+2026-12-10T19:41:09.480Z INFO [uvicorn.access] 127.0.0.1:52088 - "POST /v1/control/list-nodes HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.ActivateNode] Activated node_id=5941289362145461626
+2026-12-10T19:41:09.964Z INFO [uvicorn.access] 127.0.0.1:52102 - "POST /v1/fleet/activate-node HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.ActivateNode] Activated node_id=14102553471442497331
+2026-12-10T19:41:09.967Z INFO [uvicorn.access] 127.0.0.1:52106 - "POST /v1/fleet/activate-node HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.ActivateNode] Activated node_id=10877517132883629284
+[92mINFO [0m:      [Fleet.ActivateNode] Activated node_id=17153498297892732662
+2026-12-10T19:41:09.979Z INFO [uvicorn.access] 127.0.0.1:52098 - "POST /v1/fleet/activate-node HTTP/1.1" 200
+2026-12-10T19:41:09.999Z INFO [uvicorn.access] 127.0.0.1:52120 - "POST /v1/fleet/activate-node HTTP/1.1" 200
+2026-12-10T19:41:11.161Z INFO [uvicorn.access] 127.0.0.1:52158 - "POST /v1/control/list-nodes HTTP/1.1" 200
+2026-12-10T19:41:16.247Z INFO [uvicorn.access] 127.0.0.1:56158 - "POST /v1/control/start-run HTTP/1.1" 200
+2026-12-10T19:41:16.253Z INFO [uvicorn.access] 127.0.0.1:56158 - "POST /v1/control/stream-logs HTTP/1.1" 200
+[92mINFO [0m:      Started task 10410597648566747461 of run 15745520191890265140
+2026-12-10T19:41:17.978Z INFO [uvicorn.access] 127.0.0.1:56162 - "POST /v1/runtime/pull-task-input HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=15745520191890265140
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=15745520191890265140
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=15745520191890265140
+2026-12-10T19:41:22.237Z INFO [uvicorn.access] 127.0.0.1:52106 - "POST /v1/fleet/get-run HTTP/1.1" 200
+2026-12-10T19:41:22.243Z INFO [uvicorn.access] 127.0.0.1:52120 - "POST /v1/fleet/get-run HTTP/1.1" 200
+2026-12-10T19:41:22.247Z INFO [uvicorn.access] 127.0.0.1:52102 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=15745520191890265140
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:41:22.276Z INFO [uvicorn.access] 127.0.0.1:52106 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+2026-12-10T19:41:22.281Z INFO [uvicorn.access] 127.0.0.1:52120 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+2026-12-10T19:41:22.287Z INFO [uvicorn.access] 127.0.0.1:52102 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+2026-12-10T19:41:22.305Z INFO [uvicorn.access] 127.0.0.1:52098 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:41:22.545Z INFO [uvicorn.access] 127.0.0.1:52098 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      Finished task 10410597648566747461 of run 15745520191890265140
+2026-12-10T19:43:57.506Z INFO [uvicorn.access] 127.0.0.1:56168 - "POST /v1/runtime/push-task-output HTTP/1.1" 200
+2026-12-10T19:44:03.094Z INFO [uvicorn.access] 127.0.0.1:57924 - "POST /v1/control/start-run HTTP/1.1" 200
+2026-12-10T19:44:03.101Z INFO [uvicorn.access] 127.0.0.1:57924 - "POST /v1/control/stream-logs HTTP/1.1" 200
+[92mINFO [0m:      Started task 1780504505055384018 of run 311056356928975159
+2026-12-10T19:44:04.296Z INFO [uvicorn.access] 127.0.0.1:54574 - "POST /v1/runtime/pull-task-input HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=311056356928975159
+2026-12-10T19:44:06.673Z INFO [uvicorn.access] 127.0.0.1:57874 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:44:06.683Z INFO [uvicorn.access] 127.0.0.1:57874 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=311056356928975159
+2026-12-10T19:44:06.901Z INFO [uvicorn.access] 127.0.0.1:58404 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:44:06.951Z INFO [uvicorn.access] 127.0.0.1:58404 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=311056356928975159
+2026-12-10T19:44:07.404Z INFO [uvicorn.access] 127.0.0.1:36346 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:44:07.417Z INFO [uvicorn.access] 127.0.0.1:36346 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=311056356928975159
+2026-12-10T19:44:09.064Z INFO [uvicorn.access] 127.0.0.1:58408 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:44:09.072Z INFO [uvicorn.access] 127.0.0.1:58408 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      Finished task 1780504505055384018 of run 311056356928975159
+2026-12-10T19:46:24.315Z INFO [uvicorn.access] 127.0.0.1:54558 - "POST /v1/runtime/push-task-output HTTP/1.1" 200
+[91mERROR [0m:     [/v1/runtime/send-task-heartbeat][ApiError:1008] Runtime task-token authentication failed.
+2026-12-10T19:46:24.451Z INFO [uvicorn.access] 127.0.0.1:54558 - "POST /v1/runtime/send-task-heartbeat HTTP/1.1" 401
+2026-12-10T19:46:29.538Z INFO [uvicorn.access] 127.0.0.1:50774 - "POST /v1/control/start-run HTTP/1.1" 200
+2026-12-10T19:46:29.543Z INFO [uvicorn.access] 127.0.0.1:50774 - "POST /v1/control/stream-logs HTTP/1.1" 200
+[92mINFO [0m:      Started task 495568202915337587 of run 7174190978728203224
+2026-12-10T19:46:30.722Z INFO [uvicorn.access] 127.0.0.1:50790 - "POST /v1/runtime/pull-task-input HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=7174190978728203224
+2026-12-10T19:46:33.183Z INFO [uvicorn.access] 127.0.0.1:47240 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:46:33.200Z INFO [uvicorn.access] 127.0.0.1:47240 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=7174190978728203224
+2026-12-10T19:46:33.741Z INFO [uvicorn.access] 127.0.0.1:47248 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:46:33.750Z INFO [uvicorn.access] 127.0.0.1:47248 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=7174190978728203224
+2026-12-10T19:46:33.925Z INFO [uvicorn.access] 127.0.0.1:47276 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:46:33.933Z INFO [uvicorn.access] 127.0.0.1:47276 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=7174190978728203224
+2026-12-10T19:46:34.069Z INFO [uvicorn.access] 127.0.0.1:47306 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:46:34.144Z INFO [uvicorn.access] 127.0.0.1:47306 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      Finished task 495568202915337587 of run 7174190978728203224
+2026-12-10T19:48:49.054Z INFO [uvicorn.access] 127.0.0.1:50788 - "POST /v1/runtime/push-task-output HTTP/1.1" 200
+2026-12-10T19:48:54.336Z INFO [uvicorn.access] 127.0.0.1:38802 - "POST /v1/control/start-run HTTP/1.1" 200
+2026-12-10T19:48:54.345Z INFO [uvicorn.access] 127.0.0.1:38802 - "POST /v1/control/stream-logs HTTP/1.1" 200
+[92mINFO [0m:      Started task 15107912265094792057 of run 246059248570019073
+2026-12-10T19:48:55.335Z INFO [uvicorn.access] 127.0.0.1:38814 - "POST /v1/runtime/pull-task-input HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=246059248570019073
+2026-12-10T19:48:57.557Z INFO [uvicorn.access] 127.0.0.1:34312 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:48:57.586Z INFO [uvicorn.access] 127.0.0.1:34312 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=246059248570019073
+2026-12-10T19:48:58.941Z INFO [uvicorn.access] 127.0.0.1:34264 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:48:58.949Z INFO [uvicorn.access] 127.0.0.1:34264 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=246059248570019073
+2026-12-10T19:48:59.121Z INFO [uvicorn.access] 127.0.0.1:39706 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=246059248570019073
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:48:59.151Z INFO [uvicorn.access] 127.0.0.1:39714 - "POST /v1/fleet/get-run HTTP/1.1" 200
+2026-12-10T19:48:59.151Z INFO [uvicorn.access] 127.0.0.1:39706 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:48:59.213Z INFO [uvicorn.access] 127.0.0.1:39714 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      Finished task 15107912265094792057 of run 246059248570019073
+2026-12-10T19:50:56.433Z INFO [uvicorn.access] 127.0.0.1:38808 - "POST /v1/runtime/push-task-output HTTP/1.1" 200
+2026-12-10T19:51:01.698Z INFO [uvicorn.access] 127.0.0.1:58744 - "POST /v1/control/start-run HTTP/1.1" 200
+2026-12-10T19:51:01.704Z INFO [uvicorn.access] 127.0.0.1:58744 - "POST /v1/control/stream-logs HTTP/1.1" 200
+[92mINFO [0m:      Started task 7416590369651625359 of run 14981016806154343910
+2026-12-10T19:51:02.765Z INFO [uvicorn.access] 127.0.0.1:58754 - "POST /v1/runtime/pull-task-input HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=14981016806154343910
+2026-12-10T19:51:05.698Z INFO [uvicorn.access] 127.0.0.1:49586 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:51:05.708Z INFO [uvicorn.access] 127.0.0.1:49586 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=14981016806154343910
+2026-12-10T19:51:06.184Z INFO [uvicorn.access] 127.0.0.1:49610 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:51:06.193Z INFO [uvicorn.access] 127.0.0.1:49610 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=14981016806154343910
+2026-12-10T19:51:06.700Z INFO [uvicorn.access] 127.0.0.1:58730 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:51:06.709Z INFO [uvicorn.access] 127.0.0.1:58730 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=14981016806154343910
+2026-12-10T19:51:06.788Z INFO [uvicorn.access] 127.0.0.1:49628 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:51:06.827Z INFO [uvicorn.access] 127.0.0.1:49628 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      Finished task 7416590369651625359 of run 14981016806154343910
+2026-12-10T19:52:55.057Z INFO [uvicorn.access] 127.0.0.1:58748 - "POST /v1/runtime/push-task-output HTTP/1.1" 200
+2026-12-10T19:53:00.333Z INFO [uvicorn.access] 127.0.0.1:60680 - "POST /v1/control/start-run HTTP/1.1" 200
+2026-12-10T19:53:00.340Z INFO [uvicorn.access] 127.0.0.1:60680 - "POST /v1/control/stream-logs HTTP/1.1" 200
+[92mINFO [0m:      Started task 8216094218844669181 of run 4818076316968614766
+2026-12-10T19:53:01.212Z INFO [uvicorn.access] 127.0.0.1:60694 - "POST /v1/runtime/pull-task-input HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=4818076316968614766
+2026-12-10T19:53:03.600Z INFO [uvicorn.access] 127.0.0.1:39838 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:53:03.638Z INFO [uvicorn.access] 127.0.0.1:39838 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=4818076316968614766
+2026-12-10T19:53:03.836Z INFO [uvicorn.access] 127.0.0.1:34026 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:53:03.856Z INFO [uvicorn.access] 127.0.0.1:34026 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=4818076316968614766
+2026-12-10T19:53:04.830Z INFO [uvicorn.access] 127.0.0.1:56830 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:53:04.838Z INFO [uvicorn.access] 127.0.0.1:56830 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=4818076316968614766
+2026-12-10T19:53:04.946Z INFO [uvicorn.access] 127.0.0.1:56850 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=bdc753885bbba5aedda1ba9dcd04bdc5015db07edf8982d2051a21e7efdbe568
+2026-12-10T19:53:04.973Z INFO [uvicorn.access] 127.0.0.1:56850 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      Finished task 8216094218844669181 of run 4818076316968614766
+2026-12-10T19:55:29.756Z INFO [uvicorn.access] 127.0.0.1:60692 - "POST /v1/runtime/push-task-output HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.DeactivateNode] Deactivated node_id=10877517132883629284
+2026-12-10T19:55:30.285Z INFO [uvicorn.access] 127.0.0.1:38122 - "POST /v1/fleet/deactivate-node HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.DeactivateNode] Deactivated node_id=17153498297892732662
+2026-12-10T19:55:30.327Z INFO [uvicorn.access] 127.0.0.1:56998 - "POST /v1/fleet/deactivate-node HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.DeactivateNode] Deactivated node_id=14102553471442497331
+2026-12-10T19:55:30.348Z INFO [uvicorn.access] 127.0.0.1:56982 - "POST /v1/fleet/deactivate-node HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.DeactivateNode] Deactivated node_id=5941289362145461626
+2026-12-10T19:55:30.362Z INFO [uvicorn.access] 127.0.0.1:56954 - "POST /v1/fleet/deactivate-node HTTP/1.1" 200
+2026-12-10T19:55:30.744Z INFO [uvicorn.error] Shutting down
+2026-12-10T19:55:30.844Z INFO [uvicorn.error] Waiting for connections to close. (CTRL+C to force quit)
+[93mWARNING [0m:   Connection attempt failed, retrying in 0.21 seconds
+2026-12-10T19:55:31.646Z INFO [uvicorn.error] Waiting for application shutdown.
+[92mINFO [0m:      SuperLinkLifespan: stop
+[92mINFO [0m:      SuperExec terminated gracefully.
+[92mINFO [0m:      FastAPI lifespan: shutdown
+2026-12-10T19:55:31.810Z INFO [uvicorn.error] Application shutdown complete.
+2026-12-10T19:55:31.811Z INFO [uvicorn.error] Finished server process [5944]

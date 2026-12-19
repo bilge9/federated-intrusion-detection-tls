@@ -1,0 +1,677 @@
+>> SuperNode 1 -> 127.0.0.1:9092 (tls, zehir=%60)
+[92mINFO [0m:      Starting Flower SuperNode
+INFO:     Started server process [509426]
+INFO:     Waiting for application startup.
+[92mINFO [0m:      FastAPI lifespan: startup
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:9101 (Press CTRL+C to quit)
+[92mINFO [0m:      SuperNode ID: 5941289362145461626
+[92mINFO [0m:      Starting Flower SuperExec
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 2689938823669311772]
+[92mINFO [0m:      Receiving: train message (ID: fd8ddefb987b5ade609b32724a4cbf2275d97300d005c5b57987d60098ab303b)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[istemci 1] tur 1: 10000 örnek (iid_zehir60), yerel eğitim kaybı 0.4915
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 2689938823669311772]
+[92mINFO [0m:      Sending: train message (ID: 735221bcf850e3005cb2724826ddc693ac0c838ccb252dc5c59cb71521b69c46)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 2689938823669311772]
+[92mINFO [0m:      Receiving: train message (ID: ab9cd3b33bf9f2e5bdadbca3ae26fd4559a8c422b6aa7085abc8c4a9650f4537)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[istemci 1] tur 2: 10000 örnek (iid_zehir60), yerel eğitim kaybı 0.4033
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 2689938823669311772]
+[92mINFO [0m:      Sending: train message (ID: 700e2745de52a972dbd6c72b11cce9b00127a97c7665f4a80aa706d128b3f3c9)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 2689938823669311772]
+[92mINFO [0m:      Receiving: train message (ID: 886b594026da9406297f381ce553b9ca459cdd77b2923262e73a9120d39dd011)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[istemci 1] tur 3: 10000 örnek (iid_zehir60), yerel eğitim kaybı 0.4922
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 2689938823669311772]
+[92mINFO [0m:      Sending: train message (ID: 50539b73f50e1e85f9941ee2687227a95bf8c849ed38649edcdc054f5d2dfd94)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 2689938823669311772]
+[92mINFO [0m:      Receiving: train message (ID: d75ea06db25f13f32acdf598b9552c61b90abfc380f05c0deeffbf0218688037)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[istemci 1] tur 4: 10000 örnek (iid_zehir60), yerel eğitim kaybı 0.5544
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 2689938823669311772]
+[92mINFO [0m:      Sending: train message (ID: a8dbb7bfd0f4f1db3d26afa87c9c3be70085c71463bd949965971b1197c12559)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 2689938823669311772]
+[92mINFO [0m:      Receiving: train message (ID: 93cdbe7e3823cce4ce4f74789d73b82d8c594c76055e2938a880d4b0f03a233a)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[istemci 1] tur 5: 10000 örnek (iid_zehir60), yerel eğitim kaybı 0.5890
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 2689938823669311772]
+[92mINFO [0m:      Sending: train message (ID: d318b578604489cb9002b8e3eb16a132571a0858223c3a7783ebfbf6aebc54b9)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 2689938823669311772]
+[92mINFO [0m:      Receiving: train message (ID: 24bc4bed58df064f8b3f3521b01d1bb7721d0d4915e013e25a69a0ac16fb2573)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[istemci 1] tur 6: 10000 örnek (iid_zehir60), yerel eğitim kaybı 0.6391
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 2689938823669311772]
+[92mINFO [0m:      Sending: train message (ID: e9984128b3b99058c77cde22afb8d627d4ab70f998636feb4b79b7a90077e0b1)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 2689938823669311772]
+[92mINFO [0m:      Receiving: train message (ID: df16e684d96131257ea453dbdbcc3106caaabca2274e8c1f06a1b671f7c7f629)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[istemci 1] tur 7: 10000 örnek (iid_zehir60), yerel eğitim kaybı 0.6362
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 2689938823669311772]
+[92mINFO [0m:      Sending: train message (ID: f72c73c7d39eee0b93ac39a50559fed5b8ad79d4f321994376d0e3a47590872f)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 2689938823669311772]
+[92mINFO [0m:      Receiving: train message (ID: 4a7087a5d9fe2ae8e619ebb6be6e8dd44270e89b928dfffa6c1e357415e6d5bc)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[istemci 1] tur 8: 10000 örnek (iid_zehir60), yerel eğitim kaybı 0.6173
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 2689938823669311772]
+[92mINFO [0m:      Sending: train message (ID: 807e849326635e113d1168bd1410806d7f2e5bf6b7cea6136621fadb489ccc79)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 2689938823669311772]
+[92mINFO [0m:      Receiving: train message (ID: bd9304e2857b0b0fbd51422f3e410eb3c887d5def016372b8e87e62fe3fc6887)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[istemci 1] tur 9: 10000 örnek (iid_zehir60), yerel eğitim kaybı 0.6036
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 2689938823669311772]
+[92mINFO [0m:      Sending: train message (ID: df06710ae7ef883638ed8b3077f160f6bad3b6a48b1c139e6fa5c472d725549e)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 2689938823669311772]
+[92mINFO [0m:      Receiving: train message (ID: 5e0cb46ae7e878943052e79adc3d6f969d34bd92c4f6021d29a486cbceb4b84a)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[istemci 1] tur 10: 10000 örnek (iid_zehir60), yerel eğitim kaybı 0.5898
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 2689938823669311772]
+[92mINFO [0m:      Sending: train message (ID: 7c95eabdd7c8e53c75df91adb0e6b0ea3c4de794830060b7e0427e9495926008)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 13638378014524758835]
+[92mINFO [0m:      Receiving: train message (ID: 01266cf41a48978c77c3e05540c33160cb010e24427d40d977be1e6e8ae43078)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[istemci 1] tur 1: 10000 örnek (iid_zehir60), yerel eğitim kaybı 0.4602
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 13638378014524758835]
+[92mINFO [0m:      Sending: train message (ID: b3cf64b8cd48175d376acaf6e4663bcb66703e70380209a14fa0cee74cd8ea26)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 13638378014524758835]
+[92mINFO [0m:      Receiving: train message (ID: 712656602b773cd5a82534b7fed15c8672d5c96ae41af4bf31ff9aab73c00db8)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[istemci 1] tur 2: 10000 örnek (iid_zehir60), yerel eğitim kaybı 0.3816
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 13638378014524758835]
+[92mINFO [0m:      Sending: train message (ID: 4f822a81f7c9b95014aa1f7ff759e29605f4d650ad4b3c48ef552e76097ee54d)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 13638378014524758835]
+[92mINFO [0m:      Receiving: train message (ID: 606897a3cef8f0ad932f5cb3ef95c0c74c489ed37266f30b85bc919aaeb9d6e4)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[istemci 1] tur 3: 10000 örnek (iid_zehir60), yerel eğitim kaybı 0.4543
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 13638378014524758835]
+[92mINFO [0m:      Sending: train message (ID: 372931b45ff48eb58c8ed663ae1507fa3125ae5713acab5c220e0434f4120012)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 13638378014524758835]
+[92mINFO [0m:      Receiving: train message (ID: 9f40c8a0fd3f6adf2957cba9f19d6236d6a5b1144d3966dc0f04fccbcd139535)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[istemci 1] tur 4: 10000 örnek (iid_zehir60), yerel eğitim kaybı 0.5257
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 13638378014524758835]
+[92mINFO [0m:      Sending: train message (ID: b07165e064ee80b405ae9f54408decdf19728df8bbd5609a933a00b2848d2a51)
+[92mINFO [0m:      
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 13638378014524758835]
+[92mINFO [0m:      Receiving: train message (ID: 47d142c8824fcb5a597de64738b11553edf53c0c172ede19ec861307fa0401d3)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[istemci 1] tur 5: 10000 örnek (iid_zehir60), yerel eğitim kaybı 0.5611
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 13638378014524758835]
+[92mINFO [0m:      Sending: train message (ID: 4685024c007add08ba37ec7c0b002e1887a4f9c58f942de65a7cec59882abbed)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 13638378014524758835]
+[92mINFO [0m:      Receiving: train message (ID: 4f5db6727f620787eb155f643b3e2cfe8e32f06c15d66994f494b49795df07f3)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[istemci 1] tur 6: 10000 örnek (iid_zehir60), yerel eğitim kaybı 0.5785
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 13638378014524758835]
+[92mINFO [0m:      Sending: train message (ID: 880c79d03537c27a271fb073bdc2612e021681e54bde5471f328d8eaf510e31d)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 13638378014524758835]
+[92mINFO [0m:      Receiving: train message (ID: af2528a794062a5670847c193d5455eaacb328c682dd9c9e0a81bdcb5ae9421d)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[istemci 1] tur 7: 10000 örnek (iid_zehir60), yerel eğitim kaybı 0.5878
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 13638378014524758835]
+[92mINFO [0m:      Sending: train message (ID: 863f485f11a9595a1d93ff7b3afdf550e70f431fcc206ba9ae0f370c148189a4)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 13638378014524758835]
+[92mINFO [0m:      Receiving: train message (ID: 091d7435ca9c546b087c92f135796c6ddb9c4fad8bbb666cc451c433c48f5c40)
+[92mINFO [0m:      Start `flwr-clientapp` process
+[92mINFO [0m:      Received successfully
+[istemci 1] tur 8: 10000 örnek (iid_zehir60), yerel eğitim kaybı 0.5756
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 13638378014524758835]
+[92mINFO [0m:      Sending: train message (ID: d6ca5e46dc128dda62ea47fe72186074809a3fed3c78815c22256fe74e3fed6b)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 13638378014524758835]
+[92mINFO [0m:      Receiving: train message (ID: 61ee066f4db97db7cdccbe4e34c3a6d06a7d868768dd8ea39fd2195a867bce6e)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[istemci 1] tur 9: 10000 örnek (iid_zehir60), yerel eğitim kaybı 0.5726
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 13638378014524758835]
+[92mINFO [0m:      Sending: train message (ID: 8813a748352f20e73905635a201f1992e972d5ab8788c02ab0f59b5d7159f2ef)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 13638378014524758835]
+[92mINFO [0m:      Receiving: train message (ID: ca645b56237771be6a3c4aa5a2f0f6070d22c846c63fcaf4f08424313ba93ff5)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[istemci 1] tur 10: 10000 örnek (iid_zehir60), yerel eğitim kaybı 0.5767
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 13638378014524758835]
+[92mINFO [0m:      Sending: train message (ID: 91ff5fb1004113c8ac83a90f5d5c0bd560e8f5df37e12b7b266ec2a7fe5a51be)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 17241713028445122627]
+[92mINFO [0m:      Receiving: train message (ID: af9fc9b04aecd7ecad9d38ab5bf730aa92785ed2d68a3ae5fbbdb5e8ff06043a)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[istemci 1] tur 1: 10000 örnek (iid_zehir60), yerel eğitim kaybı 0.4428
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 17241713028445122627]
+[92mINFO [0m:      Sending: train message (ID: 4a3733fdbb069e9ba1eeac08a5fd79acca38c5dd314d0753c2bba02de6c20861)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 17241713028445122627]
+[92mINFO [0m:      Receiving: train message (ID: d6f859395b9797b86dcf1fa564ce65407afd6e3d0a9c865324f89dbc14ea8eb4)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[istemci 1] tur 2: 10000 örnek (iid_zehir60), yerel eğitim kaybı 0.3846
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 17241713028445122627]
+[92mINFO [0m:      Sending: train message (ID: e66b46071ffa56d6bf79fc83fcdfdf99e0b63ba844ba74ebaa978b70197a5228)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 17241713028445122627]
+[92mINFO [0m:      Receiving: train message (ID: fd09eba8d49e71ca1a6708fd60544ad91ff0915d23413c698af8e12bca7dbcdc)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[istemci 1] tur 3: 10000 örnek (iid_zehir60), yerel eğitim kaybı 0.4698
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 17241713028445122627]
+[92mINFO [0m:      Sending: train message (ID: e91c169c24737b2874b2938b55f77ded54bdbfe8016cf248785c523e63a85f89)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 17241713028445122627]
+[92mINFO [0m:      Receiving: train message (ID: e6725dd9c1652821e1946b6ddef2d5e4676c0695fd6a998ae10ee1740753d998)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[istemci 1] tur 4: 10000 örnek (iid_zehir60), yerel eğitim kaybı 0.5164
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 17241713028445122627]
+[92mINFO [0m:      Sending: train message (ID: 6caf6f5d7f2b08e270b84a47e98e20518cf84f09306ecc4e921bc46482455728)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 17241713028445122627]
+[92mINFO [0m:      Receiving: train message (ID: 4055024722a1945cdb0e59b4281e54d75c0aba2d973cbb164b3b6d020c193be9)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[istemci 1] tur 5: 10000 örnek (iid_zehir60), yerel eğitim kaybı 0.5596
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 17241713028445122627]
+[92mINFO [0m:      Sending: train message (ID: 6c4e1e377a375ef9751ea1c62a74c1711aec0764c49685bf045a9f485a3811a9)
+[92mINFO [0m:      
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 17241713028445122627]
+[92mINFO [0m:      Receiving: train message (ID: 4401eb75f52fd50e8e6080469b585a16f26868f7398ef9a4543cd47db5fc7739)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[istemci 1] tur 6: 10000 örnek (iid_zehir60), yerel eğitim kaybı 0.5883
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 17241713028445122627]
+[92mINFO [0m:      Sending: train message (ID: 0241a08915f6dc271f44023971d2e51e407c74453eb9cd5580293c40006815f4)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 17241713028445122627]
+[92mINFO [0m:      Receiving: train message (ID: 11e105bf6d9b8d9c2be68e2a913a9435e31cbc7a8d73ec3b0f25983dfeff4c84)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[istemci 1] tur 7: 10000 örnek (iid_zehir60), yerel eğitim kaybı 0.6134
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 17241713028445122627]
+[92mINFO [0m:      Sending: train message (ID: 7dbfa9ee09b6e59dd529afc5388b56810b7299a9cfb25381280c37fe7d33b111)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 17241713028445122627]
+[92mINFO [0m:      Receiving: train message (ID: 8cc8fee1d894ddb092ac7db240cb83d77108e326a3c89ebbaf581dc33e99e39e)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[istemci 1] tur 8: 10000 örnek (iid_zehir60), yerel eğitim kaybı 0.6047
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 17241713028445122627]
+[92mINFO [0m:      Sending: train message (ID: 91374bc18adc74099b3db3cdf321f18932eb3f1b00fa43b87b7ae2fca96a61a7)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 17241713028445122627]
+[92mINFO [0m:      Receiving: train message (ID: 7b9b1e4708b9fc2ff146e7f16981f61671e5ed6456c1b9f7927aa17c2e7bbac6)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[istemci 1] tur 9: 10000 örnek (iid_zehir60), yerel eğitim kaybı 0.5963
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 17241713028445122627]
+[92mINFO [0m:      Sending: train message (ID: 129b52f4391b031b35270c985338ee566eacc5e50736136593169ed43e288ce4)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 17241713028445122627]
+[92mINFO [0m:      Receiving: train message (ID: bfd50ef12665eb12616a030eb60351779f349f1dbe940aef2d2f933accc74b8b)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[istemci 1] tur 10: 10000 örnek (iid_zehir60), yerel eğitim kaybı 0.5861
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 17241713028445122627]
+[92mINFO [0m:      Sending: train message (ID: af1bbc289a4755798f1ac8ca80556939b0d08a9ba1f072ed46a0b2ff6da0d258)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16060341715236193652]
+[92mINFO [0m:      Receiving: train message (ID: 06e937dfc16d5c29fb99319d178132ace3bc8a3f787cccb15398e62f0ad25dec)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[istemci 1] tur 1: 10000 örnek (iid_zehir60), yerel eğitim kaybı 0.4915
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16060341715236193652]
+[92mINFO [0m:      Sending: train message (ID: 36ef1daab978549e416babdbd002b47a7b31836447b47e3a9089efaf8f838a32)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16060341715236193652]
+[92mINFO [0m:      Receiving: train message (ID: 766f1bc15d2a299c94461c2483115a1cd222cd257d857ca7b7a5cb36cbfe0957)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[istemci 1] tur 2: 10000 örnek (iid_zehir60), yerel eğitim kaybı 0.5136
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16060341715236193652]
+[92mINFO [0m:      Sending: train message (ID: 57b94c2cc15cf8899d8f9a6f306b6bcdfaeb0230ec77181107fb2dfc27950e5f)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16060341715236193652]
+[92mINFO [0m:      Receiving: train message (ID: c8c079fcbf7b4e06e621399104c66874c0a04de653a05665673c25eec7312b24)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[istemci 1] tur 3: 10000 örnek (iid_zehir60), yerel eğitim kaybı 0.7143
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16060341715236193652]
+[92mINFO [0m:      Sending: train message (ID: 35adf13ff2e575ea111457a21bef472893d6960725df1cf570c6cf3458bd7cf0)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16060341715236193652]
+[92mINFO [0m:      Receiving: train message (ID: 75e2630fe5809bce5ae6f80a99377ca85216aa4255f4e0708619a61a3cc8effb)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[istemci 1] tur 4: 10000 örnek (iid_zehir60), yerel eğitim kaybı 0.8345
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16060341715236193652]
+[92mINFO [0m:      Sending: train message (ID: 5e19e13d423d4a78d721261a9542c72897e618a3fdfa06fb88a92c0e71e2255f)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16060341715236193652]
+[92mINFO [0m:      Receiving: train message (ID: 1643eea9f24ff48f0a0dbf60b5d92f0845a397c6dc0c1cbe2116b98a9b764ced)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[istemci 1] tur 5: 10000 örnek (iid_zehir60), yerel eğitim kaybı 0.9675
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16060341715236193652]
+[92mINFO [0m:      Sending: train message (ID: ac81129ec720b1ab4282957f24c0e5c42710c4b85acb00840aafe6849bc3b94d)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16060341715236193652]
+[92mINFO [0m:      Receiving: train message (ID: 976dec0f6041f7484dae27ea0e9f31330a9635b82a1d9e4ff9a03fde4b8620b0)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[istemci 1] tur 6: 10000 örnek (iid_zehir60), yerel eğitim kaybı 1.0699
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16060341715236193652]
+[92mINFO [0m:      Sending: train message (ID: e1de31b135725c8c2ce35da79682c9d1bdb1981201034e59ce70041ecd144df3)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16060341715236193652]
+[92mINFO [0m:      Receiving: train message (ID: dfc9319a9b0b6c860fbb2a07b2c481dab957395f2577ca95be9d7d6090855398)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[istemci 1] tur 7: 10000 örnek (iid_zehir60), yerel eğitim kaybı 1.1045
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16060341715236193652]
+[92mINFO [0m:      Sending: train message (ID: ab16136916e05ecf54a0db2b9f0540e1ac04f8d172a03218bcdd4f5a652dee86)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16060341715236193652]
+[92mINFO [0m:      Receiving: train message (ID: 01cc1364291d7b9cd97e9c97ff553f1865f6eebc078842f268d101b17bdf5d7e)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[istemci 1] tur 8: 10000 örnek (iid_zehir60), yerel eğitim kaybı 1.0910
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16060341715236193652]
+[92mINFO [0m:      Sending: train message (ID: 7209e852078ee5709fb917e2b199ff3d1d2c7c5aae739d98911789569cf7bdb9)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16060341715236193652]
+[92mINFO [0m:      Receiving: train message (ID: beac947fc055b61c823d69995010071419c6c06e5163855dabd2bdfa1ca18b2b)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[istemci 1] tur 9: 10000 örnek (iid_zehir60), yerel eğitim kaybı 1.0694
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16060341715236193652]
+[92mINFO [0m:      Sending: train message (ID: dc16f3d25d6b72dcda892773312ea00bf048adf67b4c33dd11e594bf58855c8e)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16060341715236193652]
+[92mINFO [0m:      Receiving: train message (ID: cdf17950e9a205344124fb1fc6a21fa551c46c86adad630c3db8692abcff3c09)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[istemci 1] tur 10: 10000 örnek (iid_zehir60), yerel eğitim kaybı 1.0868
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16060341715236193652]
+[92mINFO [0m:      Sending: train message (ID: ccd738445dc94b85452b4fb97ad811b9973a3fc3b9a2e4f2af205c05c0c9a5fa)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16960192618726254375]
+[92mINFO [0m:      Receiving: train message (ID: 3d1344237aa9910d6a5d612723b5750ba63404aa665a3f04e11b20f4ca033429)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[istemci 1] tur 1: 10000 örnek (iid_zehir60), yerel eğitim kaybı 0.4602
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16960192618726254375]
+[92mINFO [0m:      Sending: train message (ID: 9d16bb3be6ee6748607efdd159ac76c020594bd8f7de92ebccb1a4bdbb4d61b5)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16960192618726254375]
+[92mINFO [0m:      Receiving: train message (ID: 1b012ad87039a6458815290d24f59a514bab3df9504c8ea31efd41e52f286115)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[istemci 1] tur 2: 10000 örnek (iid_zehir60), yerel eğitim kaybı 0.4841
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16960192618726254375]
+[92mINFO [0m:      Sending: train message (ID: 5fb93ebeaf8da7d7831af957edf970c2aad55fe618c30d8c255a114ab2e0f729)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16960192618726254375]
+[92mINFO [0m:      Receiving: train message (ID: 1e720e61681d71a77b1bf98c4ab0ee7f5d95ebc9e42770408172675e3c3b7d23)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[istemci 1] tur 3: 10000 örnek (iid_zehir60), yerel eğitim kaybı 0.6389
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16960192618726254375]
+[92mINFO [0m:      Sending: train message (ID: 4fe77b299176f039960a891237fbaba84d05be92a3c733623b9adfa84b5e6c0f)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16960192618726254375]
+[92mINFO [0m:      Receiving: train message (ID: 10545481e3c236a04d96f703993ca3058c1476f3ba3105f61d6736433bd683e9)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[istemci 1] tur 4: 10000 örnek (iid_zehir60), yerel eğitim kaybı 0.7744
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16960192618726254375]
+[92mINFO [0m:      Sending: train message (ID: b7c79da8054eb172ae9332a915ca4b9af258f97443e7307d3af825c69d791df3)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16960192618726254375]
+[92mINFO [0m:      Receiving: train message (ID: 18267e976235686491ac65cae93e42347b71383a7dce6437ee770426f7c1788c)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[istemci 1] tur 5: 10000 örnek (iid_zehir60), yerel eğitim kaybı 0.8559
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16960192618726254375]
+[92mINFO [0m:      Sending: train message (ID: 0a9241a3a92be54d45e1c133830fe413cafb6c960ca0639bd9c8596c4aff5feb)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16960192618726254375]
+[92mINFO [0m:      Receiving: train message (ID: 050457136a15c800674739bff99a5ada9c84420851abf0e3c8a2074e1f952a30)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[istemci 1] tur 6: 10000 örnek (iid_zehir60), yerel eğitim kaybı 0.9037
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16960192618726254375]
+[92mINFO [0m:      Sending: train message (ID: 78306e75ecf3e7586e9f1ce09435cc6f0d7122ef8e7b28232d965fdcfb0f22bf)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16960192618726254375]
+[92mINFO [0m:      Receiving: train message (ID: 9bbda11aca91241c69d9b9e1afb58ca712c8901e98a8e8f7ce9abc2d48624b37)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[istemci 1] tur 7: 10000 örnek (iid_zehir60), yerel eğitim kaybı 0.9651
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16960192618726254375]
+[92mINFO [0m:      Sending: train message (ID: 0ccbb7d4f475df133a29c1264d5be1fcc7338faaefb6319909ac73a3bd9cf15d)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16960192618726254375]
+[92mINFO [0m:      Receiving: train message (ID: 3b91957077dea6141eb6c2eeed0993fe8e78f4c711777d9c79a59a17832616d5)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[istemci 1] tur 8: 10000 örnek (iid_zehir60), yerel eğitim kaybı 0.9518
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16960192618726254375]
+[92mINFO [0m:      Sending: train message (ID: 1fa7c5a7ae5989cf649c82a1250aab236ea4048f6ded96bc420f22d544e4d132)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16960192618726254375]
+[92mINFO [0m:      Receiving: train message (ID: f1b7c2a04ec978137e2e4aae15722fee262c7cb178aaa2c56cc7ce7348cad754)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[istemci 1] tur 9: 10000 örnek (iid_zehir60), yerel eğitim kaybı 0.9913
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16960192618726254375]
+[92mINFO [0m:      Sending: train message (ID: c7d043c47cb74dd57197821a02e6c01200332a294c7adc6597cb4ae502454f98)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16960192618726254375]
+[92mINFO [0m:      Receiving: train message (ID: 70cf2e0a7f25a3a009c9a4358f9a3ae7ffe851d9fe92280433f49a43b37fe1b3)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[istemci 1] tur 10: 10000 örnek (iid_zehir60), yerel eğitim kaybı 1.0059
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16960192618726254375]
+[92mINFO [0m:      Sending: train message (ID: 40f04ba2b16bba501590ffd676fbb970da9bd47b9f5a1253e07c85e4d587e0de)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 7318796741640986821]
+[92mINFO [0m:      Receiving: train message (ID: be0bbf35de95088f789e34a96d31032afff494f59920da8e29f0487f7dd85367)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[istemci 1] tur 1: 10000 örnek (iid_zehir60), yerel eğitim kaybı 0.4428
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 7318796741640986821]
+[92mINFO [0m:      Sending: train message (ID: a7c5c1be35e4424964938a2ea708e0ff7f0880ca75aa527a6fec5734dadc4016)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 7318796741640986821]
+[92mINFO [0m:      Receiving: train message (ID: 737e94b110a78bc6d48a5a78436d5cff08db1f13c99a4a3cf6395c575344ea17)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[istemci 1] tur 2: 10000 örnek (iid_zehir60), yerel eğitim kaybı 0.4780
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 7318796741640986821]
+[92mINFO [0m:      Sending: train message (ID: d4bc2c992eed24d57c9fd26758dbe19d779ec222d0b18c062ee2a7d6a3722048)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 7318796741640986821]
+[92mINFO [0m:      Receiving: train message (ID: 97e3991cedc1e44d39d97bed5641ad4305409fba3572ac4e29a39b6e229388c0)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[istemci 1] tur 3: 10000 örnek (iid_zehir60), yerel eğitim kaybı 0.6739
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 7318796741640986821]
+[92mINFO [0m:      Sending: train message (ID: 40242b6a5abb48161ada7fd94394f1f96130aab57422436f8e38144795891a63)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 7318796741640986821]
+[92mINFO [0m:      Receiving: train message (ID: 3c9a4210beab128a4e652d323935ef377df9cf6b7e84f9ee7ceaaeed3b902a47)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[istemci 1] tur 4: 10000 örnek (iid_zehir60), yerel eğitim kaybı 0.7742
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 7318796741640986821]
+[92mINFO [0m:      Sending: train message (ID: be2d838b9e3f3261643cfe6eda2a54d1559e79ce39b1c13686da6dce0d9db0b7)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 7318796741640986821]
+[92mINFO [0m:      Receiving: train message (ID: f273e8d7fdf856f299074e917e9b61d700672dc7f117e0508df8fefe7fa027ae)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[istemci 1] tur 5: 10000 örnek (iid_zehir60), yerel eğitim kaybı 0.8743
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 7318796741640986821]
+[92mINFO [0m:      Sending: train message (ID: 538ffd35b092233956c86e6f8a8ac918bd3b8a93b70aa64a6d738a9e4bd59218)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 7318796741640986821]
+[92mINFO [0m:      Receiving: train message (ID: 30d600139a0b560708600a11f69dbaa5c1541fa2749c66929c796bb08095a1f5)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[istemci 1] tur 6: 10000 örnek (iid_zehir60), yerel eğitim kaybı 0.9383
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 7318796741640986821]
+[92mINFO [0m:      Sending: train message (ID: 5601913a38b086cc9ad7e7465a910b9817f06a92f00ef1bad458bc782c01e698)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 7318796741640986821]
+[92mINFO [0m:      Receiving: train message (ID: 1d0962fa94ccb7d5ae79d072b76aa6ff65ceb8eae2f06c88cfa80ab033217f3d)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[istemci 1] tur 7: 10000 örnek (iid_zehir60), yerel eğitim kaybı 1.0080
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 7318796741640986821]
+[92mINFO [0m:      Sending: train message (ID: 0d7f492e6aebfcfe9d550c030068eff51cf9d3e085a78e8e2468a4fe9d740de2)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 7318796741640986821]
+[92mINFO [0m:      Receiving: train message (ID: e2ae4a19efa04a07fdcb5681cb0555359fec8f94c799aee1e453fdf4dee43bd7)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[istemci 1] tur 8: 10000 örnek (iid_zehir60), yerel eğitim kaybı 1.0018
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 7318796741640986821]
+[92mINFO [0m:      Sending: train message (ID: 13b0333b3ec0115e8c5f241ef414a50fb8ef526b42b376251ae3c5cee6ab1d52)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 7318796741640986821]
+[92mINFO [0m:      Receiving: train message (ID: c25dca6c566ecd641185fb9885a00787e4b1e5b1d548b74e48ae907b8838387e)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[istemci 1] tur 9: 10000 örnek (iid_zehir60), yerel eğitim kaybı 1.0201
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 7318796741640986821]
+[92mINFO [0m:      Sending: train message (ID: 4f79f81784378cd1a6cbc05f3f970cea2602eb4edf0eabce3d985a4bc5a9c58c)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 7318796741640986821]
+[92mINFO [0m:      Receiving: train message (ID: 7c5fc786aa4491d5d0083476fe7ac876e1c1a56aaf702a2fc0ea3f5f8e43ef2a)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[istemci 1] tur 10: 10000 örnek (iid_zehir60), yerel eğitim kaybı 0.9906
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 7318796741640986821]
+[92mINFO [0m:      Sending: train message (ID: 75a92c239578c952abc7c55d814858ac54f1caaf4a6a11f369f102603b49bcb7)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      SuperNode terminated gracefully.
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+[92mINFO [0m:      FastAPI lifespan: shutdown
+INFO:     Application shutdown complete.
+INFO:     Finished server process [509426]
+[93mWARNING [0m:   Connection attempt failed, retrying in 0.84 seconds
+[92mINFO [0m:      SuperExec terminated gracefully.

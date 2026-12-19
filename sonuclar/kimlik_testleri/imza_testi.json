@@ -1,0 +1,34 @@
+[
+  {
+    "test": "K",
+    "aciklama": "gerçek özel anahtarla imza (kontrol)",
+    "beklenen": 200,
+    "alinan": 200,
+    "yanit": "\b\u0001",
+    "durum": "GEÇTİ"
+  },
+  {
+    "test": "S1",
+    "aciklama": "saldırganın özel anahtarıyla imza",
+    "beklenen": 401,
+    "alinan": 401,
+    "yanit": "{\"detail\":\"Invalid SuperNode authentication\"}",
+    "durum": "GEÇTİ"
+  },
+  {
+    "test": "S2",
+    "aciklama": "imza başlıkları yok",
+    "beklenen": 401,
+    "alinan": 401,
+    "yanit": "{\"detail\":\"Invalid SuperNode authentication\"}",
+    "durum": "GEÇTİ"
+  },
+  {
+    "test": "S3",
+    "aciklama": "10 dk önceki zaman damgası (replay)",
+    "beklenen": 401,
+    "alinan": 401,
+    "yanit": "{\"detail\":\"Invalid SuperNode authentication\"}",
+    "durum": "GEÇTİ"
+  }
+]

@@ -1,0 +1,18 @@
+>> SuperLink: 127.0.0.1:9092 (tls, sertifika: sunucu.crt)
+[93mWARNING [0m:   SuperNode authentication is disabled. The SuperLink will accept connections from any SuperNode.
+[92mINFO [0m:      Starting Flower SuperLink
+[92mINFO [0m:      Starting the SuperLink Runtime HTTP API on 127.0.0.1:9092.
+[92mINFO [0m:      Starting the SuperLink Control HTTP API on 127.0.0.1:9092.
+[92mINFO [0m:      Starting the SuperLink Fleet HTTP API on 127.0.0.1:9092.
+2026-12-10T14:51:01.187Z INFO [uvicorn.error] Started server process [248542]
+2026-12-10T14:51:01.188Z INFO [uvicorn.error] Waiting for application startup.
+[92mINFO [0m:      FastAPI lifespan: startup
+[92mINFO [0m:      SuperLinkLifespan: start
+2026-12-10T14:51:01.189Z INFO [uvicorn.error] Application startup complete.
+2026-12-10T14:51:01.189Z INFO [uvicorn.error] Uvicorn running on https://127.0.0.1:9092 (Press CTRL+C to quit)
+2026-12-10T14:51:01.391Z INFO [uvicorn.error] Shutting down
+2026-12-10T14:51:01.491Z INFO [uvicorn.error] Waiting for application shutdown.
+[92mINFO [0m:      SuperLinkLifespan: stop
+[92mINFO [0m:      FastAPI lifespan: shutdown
+2026-12-10T14:51:01.499Z INFO [uvicorn.error] Application shutdown complete.
+2026-12-10T14:51:01.499Z INFO [uvicorn.error] Finished server process [248542]

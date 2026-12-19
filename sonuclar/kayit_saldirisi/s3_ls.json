@@ -1,0 +1,55 @@
+{
+  "success": true,
+  "nodes": [
+    {
+      "node-id": "10985780419612514483",
+      "owner-name": "none",
+      "status": "online",
+      "created-at": "2026-12-10 15:10:27Z",
+      "online-at": "2026-12-10 15:10:30Z",
+      "online-elapsed": 39.820131,
+      "offline-at": "N/A",
+      "deleted-at": "N/A"
+    },
+    {
+      "node-id": "5116011138733956611",
+      "owner-name": "none",
+      "status": "online",
+      "created-at": "2026-12-10 15:10:27Z",
+      "online-at": "2026-12-10 15:10:30Z",
+      "online-elapsed": 39.829238,
+      "offline-at": "N/A",
+      "deleted-at": "N/A"
+    },
+    {
+      "node-id": "14812465141890768928",
+      "owner-name": "none",
+      "status": "online",
+      "created-at": "2026-12-10 15:10:28Z",
+      "online-at": "2026-12-10 15:10:30Z",
+      "online-elapsed": 39.822076,
+      "offline-at": "N/A",
+      "deleted-at": "N/A"
+    },
+    {
+      "node-id": "7393988973770876083",
+      "owner-name": "none",
+      "status": "online",
+      "created-at": "2026-12-10 15:10:28Z",
+      "online-at": "2026-12-10 15:10:30Z",
+      "online-elapsed": 39.824357,
+      "offline-at": "N/A",
+      "deleted-at": "N/A"
+    },
+    {
+      "node-id": "8016855613137610711",
+      "owner-name": "none",
+      "status": "online",
+      "created-at": "2026-12-10 15:11:00Z",
+      "online-at": "2026-12-10 15:11:01Z",
+      "online-elapsed": 8.646764,
+      "offline-at": "N/A",
+      "deleted-at": "N/A"
+    }
+  ]
+}

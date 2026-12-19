@@ -1,0 +1,106 @@
+>> SuperLink: 127.0.0.1:9092 (tls, sertifika: yanlis-ad.crt)
+[93mWARNING [0m:   SuperNode authentication is disabled. The SuperLink will accept connections from any SuperNode.
+[92mINFO [0m:      Starting Flower SuperLink
+[92mINFO [0m:      Starting the SuperLink Runtime HTTP API on 127.0.0.1:9092.
+[92mINFO [0m:      Starting the SuperLink Control HTTP API on 127.0.0.1:9092.
+[92mINFO [0m:      Starting the SuperLink Fleet HTTP API on 127.0.0.1:9092.
+2026-12-10T14:50:44.997Z INFO [uvicorn.error] Started server process [248123]
+2026-12-10T14:50:44.998Z INFO [uvicorn.error] Waiting for application startup.
+[92mINFO [0m:      FastAPI lifespan: startup
+[92mINFO [0m:      SuperLinkLifespan: start
+2026-12-10T14:50:44.998Z INFO [uvicorn.error] Application startup complete.
+2026-12-10T14:50:44.999Z INFO [uvicorn.error] Uvicorn running on https://127.0.0.1:9092 (Press CTRL+C to quit)
+[92mINFO [0m:      Starting Flower SuperExec
+[91mERROR [0m:     SSL/TLS handshake error detected.
+Traceback (most recent call last):
+  File "/home/bilge/Desktop/BGT/fl_ids/.venv/lib/python3.12/site-packages/httpx/_transports/default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "/home/bilge/Desktop/BGT/fl_ids/.venv/lib/python3.12/site-packages/httpx/_transports/default.py", line 250, in handle_request
+    resp = self._pool.handle_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/bilge/Desktop/BGT/fl_ids/.venv/lib/python3.12/site-packages/httpcore/_sync/connection_pool.py", line 256, in handle_request
+    raise exc from None
+  File "/home/bilge/Desktop/BGT/fl_ids/.venv/lib/python3.12/site-packages/httpcore/_sync/connection_pool.py", line 236, in handle_request
+    response = connection.handle_request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/bilge/Desktop/BGT/fl_ids/.venv/lib/python3.12/site-packages/httpcore/_sync/connection.py", line 101, in handle_request
+    raise exc
+  File "/home/bilge/Desktop/BGT/fl_ids/.venv/lib/python3.12/site-packages/httpcore/_sync/connection.py", line 78, in handle_request
+    stream = self._connect(request)
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/bilge/Desktop/BGT/fl_ids/.venv/lib/python3.12/site-packages/httpcore/_sync/connection.py", line 156, in _connect
+    stream = stream.start_tls(**kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/bilge/Desktop/BGT/fl_ids/.venv/lib/python3.12/site-packages/httpcore/_backends/sync.py", line 154, in start_tls
+    with map_exceptions(exc_map):
+  File "/usr/lib/python3.12/contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "/home/bilge/Desktop/BGT/fl_ids/.venv/lib/python3.12/site-packages/httpcore/_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: IP address mismatch, certificate is not valid for '127.0.0.1'. (_ssl.c:1000)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/bilge/Desktop/BGT/fl_ids/.venv/bin/flower-superexec", line 6, in <module>
+    sys.exit(flower_superexec())
+             ^^^^^^^^^^^^^^^^^^
+  File "/home/bilge/Desktop/BGT/fl_ids/.venv/lib/python3.12/site-packages/flwr/supercore/cli/flower_superexec.py", line 108, in flower_superexec
+    run_superexec(
+  File "/home/bilge/Desktop/BGT/fl_ids/.venv/lib/python3.12/site-packages/flwr/supercore/superexec/run_superexec.py", line 249, in run_superexec
+    combined_res = client.AcquireTask(
+                   ^^^^^^^^^^^^^^^^^^^
+  File "/home/bilge/Desktop/BGT/fl_ids/.venv/lib/python3.12/site-packages/flwr/supercore/runtime/runtime_http_client.py", line 95, in AcquireTask
+    return self._unary_unary(
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/bilge/Desktop/BGT/fl_ids/.venv/lib/python3.12/site-packages/flwr/supercore/protobuf/client.py", line 192, in _unary_unary
+    self._retry_invoker.invoke(send)
+  File "/home/bilge/Desktop/BGT/fl_ids/.venv/lib/python3.12/site-packages/flwr/supercore/retry/retry_invoker.py", line 266, in invoke
+    ret = target(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/bilge/Desktop/BGT/fl_ids/.venv/lib/python3.12/site-packages/flwr/supercore/protobuf/client.py", line 187, in send
+    http_response = self._send(context)
+                    ^^^^^^^^^^^^^^^^^^^
+  File "/home/bilge/Desktop/BGT/fl_ids/.venv/lib/python3.12/site-packages/flwr/supercore/protobuf/client.py", line 331, in _send
+    return call_next(context)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/bilge/Desktop/BGT/fl_ids/.venv/lib/python3.12/site-packages/flwr/supercore/protobuf/client.py", line 99, in call
+    return interceptor.intercept(context, call_next)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/bilge/Desktop/BGT/fl_ids/.venv/lib/python3.12/site-packages/flwr/supercore/runtime/tracing.py", line 35, in intercept
+    return call_next(context)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/bilge/Desktop/BGT/fl_ids/.venv/lib/python3.12/site-packages/flwr/supercore/protobuf/client.py", line 99, in call
+    return interceptor.intercept(context, call_next)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/bilge/Desktop/BGT/fl_ids/.venv/lib/python3.12/site-packages/flwr/supercore/interceptors/http/runtime_version.py", line 46, in intercept
+    response = call_next(context)
+               ^^^^^^^^^^^^^^^^^^
+  File "/home/bilge/Desktop/BGT/fl_ids/.venv/lib/python3.12/site-packages/flwr/supercore/protobuf/client.py", line 325, in send
+    return self._client.send(current_context.request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/bilge/Desktop/BGT/fl_ids/.venv/lib/python3.12/site-packages/httpx/_client.py", line 914, in send
+    response = self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/bilge/Desktop/BGT/fl_ids/.venv/lib/python3.12/site-packages/httpx/_client.py", line 942, in _send_handling_auth
+    response = self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/bilge/Desktop/BGT/fl_ids/.venv/lib/python3.12/site-packages/httpx/_client.py", line 979, in _send_handling_redirects
+    response = self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/bilge/Desktop/BGT/fl_ids/.venv/lib/python3.12/site-packages/httpx/_client.py", line 1014, in _send_single_request
+    response = transport.handle_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/bilge/Desktop/BGT/fl_ids/.venv/lib/python3.12/site-packages/httpx/_transports/default.py", line 249, in handle_request
+    with map_httpcore_exceptions():
+  File "/usr/lib/python3.12/contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "/home/bilge/Desktop/BGT/fl_ids/.venv/lib/python3.12/site-packages/httpx/_transports/default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: IP address mismatch, certificate is not valid for '127.0.0.1'. (_ssl.c:1000)
+2026-12-10T14:50:47.408Z INFO [uvicorn.error] Shutting down
+2026-12-10T14:50:47.509Z INFO [uvicorn.error] Waiting for application shutdown.
+[92mINFO [0m:      SuperLinkLifespan: stop
+[92mINFO [0m:      FastAPI lifespan: shutdown
+2026-12-10T14:50:47.510Z INFO [uvicorn.error] Application shutdown complete.
+2026-12-10T14:50:47.510Z INFO [uvicorn.error] Finished server process [248123]

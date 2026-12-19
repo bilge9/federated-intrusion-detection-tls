@@ -1,0 +1,42 @@
+>> SuperLink: 127.0.0.1:9092 (tls, sertifika: sunucu.crt, kimlik doğrulama: acik)
+[92mINFO [0m:      Starting Flower SuperLink
+[92mINFO [0m:      Starting the SuperLink Runtime HTTP API on 127.0.0.1:9092.
+[92mINFO [0m:      Starting the SuperLink Control HTTP API on 127.0.0.1:9092.
+[92mINFO [0m:      Starting the SuperLink Fleet HTTP API on 127.0.0.1:9092.
+2026-12-10T15:10:26.504Z INFO [uvicorn.error] Started server process [286213]
+2026-12-10T15:10:26.504Z INFO [uvicorn.error] Waiting for application startup.
+[92mINFO [0m:      FastAPI lifespan: startup
+[92mINFO [0m:      SuperLinkLifespan: start
+2026-12-10T15:10:26.505Z INFO [uvicorn.error] Application startup complete.
+2026-12-10T15:10:26.505Z INFO [uvicorn.error] Uvicorn running on https://127.0.0.1:9092 (Press CTRL+C to quit)
+[92mINFO [0m:      Starting Flower SuperExec
+2026-12-10T15:10:27.257Z INFO [uvicorn.access] 127.0.0.1:49228 - "POST /v1/control/register-node HTTP/1.1" 200
+2026-12-10T15:10:27.808Z INFO [uvicorn.access] 127.0.0.1:49242 - "POST /v1/control/register-node HTTP/1.1" 200
+2026-12-10T15:10:28.377Z INFO [uvicorn.access] 127.0.0.1:49252 - "POST /v1/control/register-node HTTP/1.1" 200
+2026-12-10T15:10:28.933Z INFO [uvicorn.access] 127.0.0.1:49260 - "POST /v1/control/register-node HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.ActivateNode] Activated node_id=5116011138733956611
+2026-12-10T15:10:30.095Z INFO [uvicorn.access] 127.0.0.1:49284 - "POST /v1/fleet/activate-node HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.ActivateNode] Activated node_id=7393988973770876083
+[92mINFO [0m:      [Fleet.ActivateNode] Activated node_id=14812465141890768928
+[92mINFO [0m:      [Fleet.ActivateNode] Activated node_id=10985780419612514483
+2026-12-10T15:10:30.105Z INFO [uvicorn.access] 127.0.0.1:49292 - "POST /v1/fleet/activate-node HTTP/1.1" 200
+2026-12-10T15:10:30.105Z INFO [uvicorn.access] 127.0.0.1:49272 - "POST /v1/fleet/activate-node HTTP/1.1" 200
+2026-12-10T15:10:30.106Z INFO [uvicorn.access] 127.0.0.1:49286 - "POST /v1/fleet/activate-node HTTP/1.1" 200
+2026-12-10T15:11:00.026Z INFO [uvicorn.access] 127.0.0.1:58218 - "POST /v1/control/register-node HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.ActivateNode] Activated node_id=8016855613137610711
+2026-12-10T15:11:01.275Z INFO [uvicorn.access] 127.0.0.1:58232 - "POST /v1/fleet/activate-node HTTP/1.1" 200
+2026-12-10T15:11:09.921Z INFO [uvicorn.access] 127.0.0.1:56454 - "POST /v1/control/list-nodes HTTP/1.1" 200
+2026-12-10T15:11:10.491Z INFO [uvicorn.access] 127.0.0.1:56470 - "POST /v1/control/unregister-node HTTP/1.1" 200
+2026-12-10T15:11:12.354Z INFO [uvicorn.access] 127.0.0.1:49272 - "POST /v1/fleet/send-node-heartbeat HTTP/1.1" 401
+2026-12-10T15:11:12.481Z INFO [uvicorn.access] 127.0.0.1:49272 - "POST /v1/fleet/deactivate-node HTTP/1.1" 401
+[92mINFO [0m:      [Fleet.DeactivateNode] Deactivated node_id=8016855613137610711
+2026-12-10T15:11:48.861Z INFO [uvicorn.access] 127.0.0.1:58232 - "POST /v1/fleet/deactivate-node HTTP/1.1" 200
+2026-12-10T15:11:56.448Z INFO [uvicorn.error] Shutting down
+2026-12-10T15:11:56.549Z INFO [uvicorn.error] Waiting for connections to close. (CTRL+C to force quit)
+[93mWARNING [0m:   Connection attempt failed, retrying in 0.97 seconds
+2026-12-10T15:11:56.750Z INFO [uvicorn.error] Waiting for application shutdown.
+[92mINFO [0m:      SuperLinkLifespan: stop
+[92mINFO [0m:      SuperExec terminated gracefully.
+[92mINFO [0m:      FastAPI lifespan: shutdown
+2026-12-10T15:11:56.965Z INFO [uvicorn.error] Application shutdown complete.
+2026-12-10T15:11:56.965Z INFO [uvicorn.error] Finished server process [286213]

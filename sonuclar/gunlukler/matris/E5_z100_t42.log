@@ -1,0 +1,143 @@
+Flower App configuration warnings in '/home/bilge/Desktop/BGT/fl_ids/pyproject.toml':
+- Recommended property "license" missing in [project]
+Using SuperLink: tls (127.0.0.1:9092)
+Successfully started run 15745520191890265140
+[92mINFO [0m:      Starting logstream for run_id `15745520191890265140`
+[92mINFO [0m:      Start `flwr-serverapp` process
+[93mWARNING [0m:   fraction_evaluate is set to 0.0. Federated evaluation will be skipped.
+[sunucu] E5_z100 | tohum 42 | senaryo iid | strateji fedavg | 10 tur
+[92mINFO [0m:      Starting KayitliFedAvg strategy:
+[92mINFO [0m:      	├── Number of rounds: 10
+[92mINFO [0m:      	├── ArrayRecord (0.02 MB)
+[92mINFO [0m:      	├── ConfigRecord (train): {'lr': 0.001, 'batch-size': 128, 'local-epochs': 1, 'tohum': 42}
+[92mINFO [0m:      	├── ConfigRecord (evaluate): (empty!)
+[92mINFO [0m:      	├──> Sampling:
+[92mINFO [0m:      	│	├──Fraction: train (1.00) | evaluate ( 0.00)
+[92mINFO [0m:      	│	├──Minimum nodes: train (4) | evaluate (0)
+[92mINFO [0m:      	│	└──Minimum available nodes: 4
+[92mINFO [0m:      	└──> Keys in records:
+[92mINFO [0m:      		├── Weighted by: 'num-examples'
+[92mINFO [0m:      		├── ArrayRecord key: 'arrays'
+[92mINFO [0m:      		└── ConfigRecord key: 'config'
+[92mINFO [0m:      
+[sunucu] tur  0 | val kaybı 0.6966 acc 0.4998 F1 0.6665 FPR 1.0000
+[92mINFO [0m:      Initial global evaluation results: {'val_loss': 0.6966392397880554, 'val_f1': 0.6664888651820243}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 1/10]
+[92mINFO [0m:      configure_train: Sampled 4 nodes (out of 4)
+[92mINFO [0m:      aggregate_train: Received 4 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train-loss': 0.32419196018278595, 'istemci-no': 2.5}
+[92mINFO [0m:      Global evaluation
+[sunucu] tur  1 | val kaybı 0.1707 acc 0.9800 F1 0.9796 FPR 0.0000
+[92mINFO [0m:      	└──> MetricRecord: {'val_loss': 0.1706688404083252, 'val_f1': 0.9795918367346939}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 2/10]
+[92mINFO [0m:      configure_train: Sampled 4 nodes (out of 4)
+[92mINFO [0m:      aggregate_train: Received 4 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train-loss': 0.0823703042730689, 'istemci-no': 2.5}
+[92mINFO [0m:      Global evaluation
+[sunucu] tur  2 | val kaybı 0.0962 acc 0.9846 F1 0.9844 FPR 0.0000
+[92mINFO [0m:      	└──> MetricRecord: {'val_loss': 0.09617729485034943, 'val_f1': 0.9843591306114158}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 3/10]
+[92mINFO [0m:      configure_train: Sampled 4 nodes (out of 4)
+[92mINFO [0m:      aggregate_train: Received 4 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train-loss': 0.0931192005570978, 'istemci-no': 2.5}
+[92mINFO [0m:      Global evaluation
+[sunucu] tur  3 | val kaybı 0.0782 acc 0.9856 F1 0.9854 FPR 0.0000
+[92mINFO [0m:      	└──> MetricRecord: {'val_loss': 0.07818885892629623, 'val_f1': 0.9853896103896103}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 4/10]
+[92mINFO [0m:      configure_train: Sampled 4 nodes (out of 4)
+[92mINFO [0m:      aggregate_train: Received 4 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train-loss': 0.10693275728709996, 'istemci-no': 2.5}
+[92mINFO [0m:      Global evaluation
+[sunucu] tur  4 | val kaybı 0.0707 acc 0.9856 F1 0.9854 FPR 0.0000
+[92mINFO [0m:      	└──> MetricRecord: {'val_loss': 0.07070086151361465, 'val_f1': 0.9853896103896103}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 5/10]
+[92mINFO [0m:      configure_train: Sampled 4 nodes (out of 4)
+[92mINFO [0m:      aggregate_train: Received 4 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train-loss': 0.11846189054157584, 'istemci-no': 2.5}
+[92mINFO [0m:      Global evaluation
+[sunucu] tur  5 | val kaybı 0.0686 acc 0.9860 F1 0.9858 FPR 0.0000
+[92mINFO [0m:      	└──> MetricRecord: {'val_loss': 0.0686461329460144, 'val_f1': 0.9858012170385395}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 6/10]
+[92mINFO [0m:      configure_train: Sampled 4 nodes (out of 4)
+[92mINFO [0m:      aggregate_train: Received 4 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train-loss': 0.1259471216533333, 'istemci-no': 2.5}
+[92mINFO [0m:      Global evaluation
+[sunucu] tur  6 | val kaybı 0.0672 acc 0.9862 F1 0.9860 FPR 0.0000
+[92mINFO [0m:      	└──> MetricRecord: {'val_loss': 0.06716280430555344, 'val_f1': 0.986006895153113}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 7/10]
+[92mINFO [0m:      configure_train: Sampled 4 nodes (out of 4)
+[92mINFO [0m:      aggregate_train: Received 4 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train-loss': 0.12849494932238015, 'istemci-no': 2.5}
+[92mINFO [0m:      Global evaluation
+[sunucu] tur  7 | val kaybı 0.0646 acc 0.9862 F1 0.9860 FPR 0.0000
+[92mINFO [0m:      	└──> MetricRecord: {'val_loss': 0.06461361795663834, 'val_f1': 0.986006895153113}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 8/10]
+[92mINFO [0m:      configure_train: Sampled 4 nodes (out of 4)
+[92mINFO [0m:      aggregate_train: Received 4 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train-loss': 0.11820524237956853, 'istemci-no': 2.5}
+[92mINFO [0m:      Global evaluation
+[sunucu] tur  8 | val kaybı 0.0648 acc 0.9866 F1 0.9864 FPR 0.0000
+[92mINFO [0m:      	└──> MetricRecord: {'val_loss': 0.06479882448911667, 'val_f1': 0.9864180012162984}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 9/10]
+[92mINFO [0m:      configure_train: Sampled 4 nodes (out of 4)
+[92mINFO [0m:      aggregate_train: Received 4 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train-loss': 0.11205106458459049, 'istemci-no': 2.5}
+[92mINFO [0m:      Global evaluation
+[sunucu] tur  9 | val kaybı 0.0644 acc 0.9866 F1 0.9864 FPR 0.0000
+[92mINFO [0m:      	└──> MetricRecord: {'val_loss': 0.06438448280096054, 'val_f1': 0.9864180012162984}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 10/10]
+[92mINFO [0m:      configure_train: Sampled 4 nodes (out of 4)
+[92mINFO [0m:      aggregate_train: Received 4 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train-loss': 0.1019073337905109, 'istemci-no': 2.5}
+[92mINFO [0m:      Global evaluation
+[sunucu] tur 10 | val kaybı 0.0614 acc 0.9866 F1 0.9864 FPR 0.0000
+[92mINFO [0m:      	└──> MetricRecord: {'val_loss': 0.06142961606383324, 'val_f1': 0.9864180012162984}
+[92mINFO [0m:      
+[92mINFO [0m:      Strategy execution finished in 155.89s
+[92mINFO [0m:      
+[92mINFO [0m:      Final results:
+[92mINFO [0m:      
+[92mINFO [0m:      	Global Arrays:
+[92mINFO [0m:      		ArrayRecord (0.019 MB)
+[92mINFO [0m:      	
+[92mINFO [0m:      	Aggregated ClientApp-side Train Metrics:
+[92mINFO [0m:      	{ 1: {'istemci-no': '2.5000e+00', 'train-loss': '3.2419e-01'},
+[92mINFO [0m:      	  2: {'istemci-no': '2.5000e+00', 'train-loss': '8.2370e-02'},
+[92mINFO [0m:      	  3: {'istemci-no': '2.5000e+00', 'train-loss': '9.3119e-02'},
+[92mINFO [0m:      	  4: {'istemci-no': '2.5000e+00', 'train-loss': '1.0693e-01'},
+[92mINFO [0m:      	  5: {'istemci-no': '2.5000e+00', 'train-loss': '1.1846e-01'},
+[92mINFO [0m:      	  6: {'istemci-no': '2.5000e+00', 'train-loss': '1.2595e-01'},
+[92mINFO [0m:      	  7: {'istemci-no': '2.5000e+00', 'train-loss': '1.2849e-01'},
+[92mINFO [0m:      	  8: {'istemci-no': '2.5000e+00', 'train-loss': '1.1821e-01'},
+[92mINFO [0m:      	  9: {'istemci-no': '2.5000e+00', 'train-loss': '1.1205e-01'},
+[92mINFO [0m:      	  10: {'istemci-no': '2.5000e+00', 'train-loss': '1.0191e-01'}}
+[92mINFO [0m:      	
+[92mINFO [0m:      	Aggregated ClientApp-side Evaluate Metrics:
+[92mINFO [0m:      	{}
+[92mINFO [0m:      	
+[92mINFO [0m:      	ServerApp-side Evaluate Metrics:
+[92mINFO [0m:      	{ 0: {'val_f1': '6.6649e-01', 'val_loss': '6.9664e-01'},
+[92mINFO [0m:      	  1: {'val_f1': '9.7959e-01', 'val_loss': '1.7067e-01'},
+[92mINFO [0m:      	  2: {'val_f1': '9.8436e-01', 'val_loss': '9.6177e-02'},
+[92mINFO [0m:      	  3: {'val_f1': '9.8539e-01', 'val_loss': '7.8189e-02'},
+[92mINFO [0m:      	  4: {'val_f1': '9.8539e-01', 'val_loss': '7.0701e-02'},
+[92mINFO [0m:      	  5: {'val_f1': '9.8580e-01', 'val_loss': '6.8646e-02'},
+[92mINFO [0m:      	  6: {'val_f1': '9.8601e-01', 'val_loss': '6.7163e-02'},
+[92mINFO [0m:      	  7: {'val_f1': '9.8601e-01', 'val_loss': '6.4614e-02'},
+[92mINFO [0m:      	  8: {'val_f1': '9.8642e-01', 'val_loss': '6.4799e-02'},
+[92mINFO [0m:      	  9: {'val_f1': '9.8642e-01', 'val_loss': '6.4384e-02'},
+[92mINFO [0m:      	  10: {'val_f1': '9.8642e-01', 'val_loss': '6.1430e-02'}}
+[92mINFO [0m:      
+[sunucu] Bitti: 155.9 sn | TEST acc 0.9904 P 1.0000 R 0.9808 F1 0.9903 FPR 0.0000
+[sunucu] Yazıldı: /home/bilge/Desktop/BGT/fl_ids/sonuclar/e5_z100/tohum42
+[92mINFO [0m:      

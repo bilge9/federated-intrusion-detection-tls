@@ -1,0 +1,17 @@
+# Sanal ortam ve önbellekler
+.venv/
+__pycache__/
+*.pyc
+
+# GİZLİ: özel anahtarlar ve sertifika anahtarları ASLA teslim edilmez / paylaşılmaz
+anahtarlar/
+sertifikalar/*.key
+*.key
+*.pem.key
+
+# Betikle yeniden üretilebilen veriler (scripts/bolustur.py)
+istemci_verileri/*/
+
+# Flower çalışma zamanı durumu
+*.db
+.flwr/

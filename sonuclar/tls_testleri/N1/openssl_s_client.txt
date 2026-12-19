@@ -1,0 +1,4 @@
+Can't use SSL_get_servername
+depth=0 C = TR, O = BGT Lab, CN = localhost
+verify error:num=20:unable to get local issuer certificate
+4037C8F099770000:error:0A000086:SSL routines:tls_post_process_server_certificate:certificate verify failed:../ssl/statem/statem_clnt.c:1889:
