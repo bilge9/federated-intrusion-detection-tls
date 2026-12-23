@@ -12,7 +12,7 @@ BGT/
 ├── FL_TLS_Ortak_Veri_v1/     ders kapsamında paylaşılan ortak paket (DEĞİŞTİRİLMEZ)
 └── fl_ids/                   bu proje
     ├── fedids/               ortak kod: veri yükleme/ölçekleme, MLP, ölçütler
-    ├── scripts/              çalıştırılabilir betikler (bölüştürme, E1, ...)
+    ├── scripts/              çalıştırılabilir betikler (bölüştürme, E1, özet, değerlendirme, ...)
     ├── istemci_verileri/     istemci bölüştürmeleri (betikle üretilir)
     ├── sonuclar/             deney çıktıları
     └── requirements.lock.txt sürüm kilidi (flwr==1.44.0)
@@ -117,6 +117,20 @@ gerçek kurulumda Control API ayrı ağ, mTLS'li ters vekil veya OIDC ile korunm
 > Not: Flower 1.44'te Fleet/Control/Runtime API'leri tek bir HTTP portunda, **HTTP/1.1 + protobuf**
 > gövdeleriyle (`application/protobuf`) çalışır (eski sürümlerdeki gRPC/HTTP2 değil).
 > Wireshark'ta 9092 portunu **Decode As → HTTP** ile çözümleyiniz.
+
+### Kaydedilmiş bir modeli yeni bir veri dosyasında değerlendirme
+
+```bash
+python scripts/degerlendir.py YENI_TEST.csv                                         # varsayılan: E3 tohum 42 modeli
+python scripts/degerlendir.py YENI_TEST.csv --model sonuclar/e6_z100/tohum42/model.pt
+python scripts/degerlendir.py YENI_TEST.csv --cikti sonuclar/yeni_test/tahminler.csv  # satır satır tahminler
+```
+
+Eğitimdeki ön işlemenin aynısı uygulanır (39 özellik adla ve sırayla seçilir, ortak `mean/scale`
+ile ölçeklenir, karar `logit ≥ 0`). Ortak paket biçimi (`label` 0/1, `attack_type`), ham CICIoT2023
+biçimi (`Label` = BENIGN / saldırı adı) ve etiketsiz dosya kabul edilir; sonsuz/eksik değerli
+satırlar atılıp sayısı bildirilir. Etiket varsa ölçütler, karışıklık matrisi ve saldırı ailesi
+başına recall basılır.
 
 ## Deney kuralları (özet)
 
