@@ -3,8 +3,6 @@
 Bilgisayar Güvenliğinin Temelleri dönem ödevi. 1 koordinatör sunucu + 4 bağımsız istemci,
 Flower 1.44.0, TLS, istemci kimlik doğrulaması, model zehirleme ve savunma.
 
-> Bu README proje ilerledikçe tamamlanacaktır.
-
 ## Klasör yapısı
 
 ```
@@ -143,3 +141,46 @@ başına recall basılır.
 | Tohumlar | 42 (E1, E2), 42/43/44 (E3–E6) |
 | Ölçekleme | `ortak_yapilandirma.json` mean/scale, yeniden hesaplanmaz |
 | val / test | yalnızca sunucuda; test yalnızca nihai değerlendirmede |
+
+## Ortam (deneylerin yapıldığı makine)
+
+| | |
+|---|---|
+| İşletim sistemi | Ubuntu 24.04.5 LTS, Linux 7.0.0-44-generic |
+| İşlemci | 13th Gen Intel Core i7-13700H (20 iş parçacığı) |
+| Bellek | 16 GB (işletim sisteminin gördüğü 15,6 GB) |
+| GPU | kullanılmadı (PyTorch CPU sürümü) |
+| Python | 3.12.3 |
+| Ana paketler | flwr 1.44.0, torch 2.15.0+cpu, numpy 2.5.5, pandas 3.1.2, scikit-learn 1.10.0, scipy 1.18.1, cryptography 50.0.2, matplotlib 3.11.2 (tamamı `requirements.lock.txt`) |
+| Araçlar | OpenSSL 3.0.13, TShark (Wireshark) 4.2.2 |
+| Ağ | tek makine, loopback (`127.0.0.1`), SuperLink portu 9092 |
+
+Deneylerin tamamı bu makinede yapıldı; çalışma süreleri makinenin o anki yüküne göre değişir
+(ör. E1 eğitimi 6–12 sn), ölçütler ise aynı tohumla birebir tekrarlanır.
+
+## Kanıtlar ve gizli bilgiler
+
+| Klasör | İçerik |
+|---|---|
+| `sonuclar/pcap/` | açıklamalı iki ağ kaydı (`e2_sifresiz.pcapng`, `e3_tls.pcapng`), `kanit_ozeti.json`, `ACIKLAMA.md` |
+| `sonuclar/tls_testleri/` | sertifika testleri P1, N1–N4: sunucu/istemci günlükleri, `openssl s_client` çıktıları, `ozet.txt` |
+| `sonuclar/kimlik_testleri/` | kimlik doğrulama testleri P1–P4, N1–N3: günlükler, `imza_testi.json`, `ozet.txt` |
+| `sonuclar/kayit_saldirisi/` | Control API kayıt zayıflığının gösterimi |
+| `sonuclar/<deney>/tohum<t>/` | `turlar.csv`, `istemci_egitimi.csv`, `test_olcutleri.json`, `model.pt`, `baslangic_agirliklari.pt`, grafikler |
+| `sonuclar/ozet/` | ana tablo (ortalama ± std), eşleştirilmiş karşılaştırmalar, aile bazlı recall, grafikler |
+
+Özel anahtarlar (`anahtarlar/`, `sertifikalar/*.key`), erişim belirteçleri ve parolalar depoda ve teslim
+dosyalarında **yoktur** (`.gitignore`). Depoda yalnızca açık anahtarlar (`acik_anahtarlar/*.pub`) ve
+sertifikalar (`*.crt`) bulunur; özel anahtarlar `calistir/sertifika_uret.sh` ve
+`calistir/anahtar_uret.sh` ile her kurulumda yeniden üretilir.
+
+## Yapay zekâ araçlarının kullanımı
+
+Projede Anthropic'in Claude Code aracı (Claude Opus modeli) kullanılmıştır. Araç; kodun yazılmasında
+(`fedids/`, `scripts/`, `calistir/`), sertifika ve anahtar üretim betiklerinde, deneylerin
+otomasyonunda, paket kaydı analizinde, istatistiksel özetin ve grafiklerin hazırlanmasında, bu
+README'nin ve raporun taslağının yazılmasında kullanılmıştır. Proje ekibi gereksinimleri belirlemiş,
+kodu ve deney düzenini adım adım inceleyip anlamış, prova koşularıyla resmî sonuçların birebir
+tekrarlandığını doğrulamış, paket kayıtlarını Wireshark'ta ve sertifikaları openssl ile incelemiş,
+sonuçları yorumlamış ve raporu gözden geçirmiştir. Sürüm denetimi ve depo yönetimi ekip tarafından
+yapılmıştır.
