@@ -16,7 +16,10 @@ D="$PROJE/sertifikalar"
 GUN=365
 
 if [[ "${1:-}" == "--yeniden" ]]; then rm -rf "$D"; fi
-if [[ -f "$D/ca.crt" ]]; then echo "Sertifikalar zaten var: $D (yeniden üretmek için --yeniden)"; exit 0; fi
+if [[ -f "$D/ca.key" && -f "$D/sunucu.key" ]]; then echo "Sertifikalar zaten var: $D (yeniden üretmek için --yeniden)"; exit 0; fi
+# Depodan/teslimden gelen kopyada .crt dosyaları vardır ama özel anahtarlar (teslim edilmez) yoktur:
+# anahtarsız sertifika kullanılamaz, bu yüzden PKI baştan üretilir.
+rm -rf "$D"
 
 umask 077                        # oluşan dosyalar yalnızca sahibince okunabilsin
 mkdir -p "$D/test"
