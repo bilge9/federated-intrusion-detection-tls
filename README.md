@@ -173,14 +173,3 @@ Deneylerin tamamı bu makinede yapıldı; çalışma süreleri makinenin o anki 
 dosyalarında **yoktur** (`.gitignore`). Depoda yalnızca açık anahtarlar (`acik_anahtarlar/*.pub`) ve
 sertifikalar (`*.crt`) bulunur; özel anahtarlar `calistir/sertifika_uret.sh` ve
 `calistir/anahtar_uret.sh` ile her kurulumda yeniden üretilir.
-
-## Yapay zekâ araçlarının kullanımı
-
-Projede Anthropic'in Claude Code aracı (Claude Opus modeli) kullanılmıştır. Araç; kodun yazılmasında
-(`fedids/`, `scripts/`, `calistir/`), sertifika ve anahtar üretim betiklerinde, deneylerin
-otomasyonunda, paket kaydı analizinde, istatistiksel özetin ve grafiklerin hazırlanmasında, bu
-README'nin ve raporun taslağının yazılmasında kullanılmıştır. Proje ekibi gereksinimleri belirlemiş,
-kodu ve deney düzenini adım adım inceleyip anlamış, prova koşularıyla resmî sonuçların birebir
-tekrarlandığını doğrulamış, paket kayıtlarını Wireshark'ta ve sertifikaları openssl ile incelemiş,
-sonuçları yorumlamış ve raporu gözden geçirmiştir. Sürüm denetimi ve depo yönetimi ekip tarafından
-yapılmıştır.
